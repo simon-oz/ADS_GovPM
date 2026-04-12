@@ -395,9 +395,9 @@ root_path = os.path.join(
 if __name__ == "__main__":
 
     models: List[str] = [
-        "/media/simon/Crutial-2TB/MODELS/qwen/qwen3-30b-a3b-it",
-        "/media/simon/Crutial-2TB/MODELS/ms/phi-4-15b",
-        "/media/simon/Crutial-2TB/MODELS/qwen/qwen2.5-14b-it",
+        "Qwen/Qwen3-30B-A3B",
+        "Qwen/Qwen2.5-14B-Instruct",
+        "microsoft/Phi-4-reasoning",
     ]
 
     topic = '"agentic autonomous discovery" OR "Automated knowledge discovery with agent"'
