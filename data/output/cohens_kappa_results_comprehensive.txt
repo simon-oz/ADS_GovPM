@@ -1,0 +1,75 @@
+======================================================================
+Cohen's Kappa Analysis Results
+Comprehensive Analysis: Whole Dataset & Post-2023 Dataset
+======================================================================
+
+Columns Analyzed:
+  - Relevance_phi-4-15b
+  - Relevance_qwen2.5-14b-it
+  - Relevance_qwen3-30b-a3b-it
+  - Human_judge
+
+Source Definitions:
+  - Arxiv: Source contains 'A' (A, AS, AW, ASW)
+  - Scopus: Source contains 'S' (S, AS, SW, ASW)
+  - WoS: Source contains 'W' (W, AW, SW, ASW)
+
+======================================================================
+Whole Dataset (n=241)
+======================================================================
+
+----------------------------------------------------------------------
+Overall Pairwise Cohen's Kappa
+----------------------------------------------------------------------
+
+phi-4-15b vs qwen3-30b-a3b: Kappa=0.6055 (Substantial), Agreement=87.14%
+qwen2.5-14b vs Human: Kappa=0.5637 (Moderate), Agreement=78.01%
+phi-4-15b vs qwen2.5-14b: Kappa=0.4694 (Moderate), Agreement=73.86%
+qwen2.5-14b vs qwen3-30b-a3b: Kappa=0.2886 (Fair), Agreement=65.15%
+phi-4-15b vs Human: Kappa=0.2863 (Fair), Agreement=59.34%
+qwen3-30b-a3b vs Human: Kappa=0.1859 (Slight), Agreement=51.45%
+
+----------------------------------------------------------------------
+Cohen's Kappa by Source (Human vs Models)
+----------------------------------------------------------------------
+
+Source     phi-4-15b    qwen2.5-14b  qwen3-30b    N     
+----------------------------------------------------
+Arxiv      0.4058       0.6521       0.1859       123   
+Scopus     0.1921       0.4443       0.1349       125   
+WoS        0.2404       0.4497       0.1191       50    
+
+======================================================================
+Post-2023 Dataset (Year > 2023) (n=161)
+======================================================================
+
+----------------------------------------------------------------------
+Overall Pairwise Cohen's Kappa
+----------------------------------------------------------------------
+
+qwen2.5-14b vs Human: Kappa=0.7387 (Substantial), Agreement=86.96%
+phi-4-15b vs qwen2.5-14b: Kappa=0.5482 (Moderate), Agreement=78.26%
+phi-4-15b vs qwen3-30b-a3b: Kappa=0.5371 (Moderate), Agreement=85.09%
+phi-4-15b vs Human: Kappa=0.4988 (Moderate), Agreement=75.16%
+qwen2.5-14b vs qwen3-30b-a3b: Kappa=0.2454 (Fair), Agreement=64.60%
+qwen3-30b-a3b vs Human: Kappa=0.2439 (Fair), Agreement=62.73%
+
+----------------------------------------------------------------------
+Cohen's Kappa by Source (Human vs Models)
+----------------------------------------------------------------------
+
+Source     phi-4-15b    qwen2.5-14b  qwen3-30b    N     
+----------------------------------------------------
+Arxiv      0.4326       0.7019       0.1623       111   
+Scopus     0.5967       0.8165       0.3056       57    
+WoS        0.6567       0.9125       0.2418       23    
+
+======================================================================
+Interpretation Guide
+======================================================================
+  < 0.00: Poor
+  0.00 - 0.20: Slight
+  0.21 - 0.40: Fair
+  0.41 - 0.60: Moderate
+  0.61 - 0.80: Substantial
+  0.81 - 1.00: Almost Perfect
