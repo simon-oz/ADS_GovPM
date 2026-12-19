@@ -15,19 +15,19 @@ Source Definitions:
   - WoS: Source contains 'W' (W, AW, SW, ASW)
 
 ======================================================================
-Whole Dataset (n=241)
+Whole Dataset (n=240)
 ======================================================================
 
 ----------------------------------------------------------------------
 Overall Pairwise Cohen's Kappa
 ----------------------------------------------------------------------
 
-phi-4-15b vs qwen3-30b-a3b: Kappa=0.6055 (Substantial), Agreement=87.14%
-qwen2.5-14b vs Human: Kappa=0.5554 (Moderate), Agreement=77.59%
-phi-4-15b vs qwen2.5-14b: Kappa=0.4694 (Moderate), Agreement=73.86%
-phi-4-15b vs Human: Kappa=0.2910 (Fair), Agreement=59.75%
-qwen2.5-14b vs qwen3-30b-a3b: Kappa=0.2886 (Fair), Agreement=65.15%
-qwen3-30b-a3b vs Human: Kappa=0.1889 (Slight), Agreement=51.87%
+phi-4-15b vs qwen3-30b-a3b: Kappa=0.6051 (Substantial), Agreement=87.08%
+qwen2.5-14b vs Human: Kappa=0.5613 (Moderate), Agreement=77.92%
+phi-4-15b vs qwen2.5-14b: Kappa=0.4684 (Moderate), Agreement=73.75%
+phi-4-15b vs Human: Kappa=0.2941 (Fair), Agreement=60.00%
+qwen2.5-14b vs qwen3-30b-a3b: Kappa=0.2877 (Fair), Agreement=65.00%
+qwen3-30b-a3b vs Human: Kappa=0.1909 (Slight), Agreement=52.08%
 
 ----------------------------------------------------------------------
 Cohen's Kappa by Source (Human vs Models)
@@ -35,7 +35,7 @@ Cohen's Kappa by Source (Human vs Models)
 
 Source     phi-4-15b    qwen2.5-14b  qwen3-30b    N     
 ----------------------------------------------------
-Arxiv      0.4058       0.6521       0.1859       123   
+Arxiv      0.4151       0.6654       0.1904       122   
 Scopus     0.2005       0.4282       0.1411       125   
 WoS        0.2617       0.4094       0.1304       50    
 
