@@ -1,12 +1,15 @@
 """Assign themes to the March paper list by keyword or semantic similarity."""
 
 import argparse
+from pathlib import Path
+from time import time_ns
 
 import pandas as pd
 
-from workflow_paths import (
-    PAPER_LIST, REBUILD_DIR, new_output_path, project_path, validate_titles, write_new_csv,
-)
+ROOT = Path(__file__).resolve().parents[1]
+PAPER_LIST = ROOT / "data/input/paper_list-2026-03-28_labelled.csv"
+OUTPUT_FILE = ROOT / "data/output/classified_papers.csv"
+REVIEWED = ROOT / "data/output/merged-2026-03-28_processed_filled_RJ.csv"
 
 LABELS = ("Relevant", "Not Relevant", "MA", "MO")
 MODEL = "sentence-transformers/all-MiniLM-L6-v2"
@@ -84,7 +87,7 @@ def semantic_themes(texts, model_dir=None):
     if model_dir is None:
         model = SentenceTransformer(MODEL, revision=MODEL_REVISION)
     else:
-        model = SentenceTransformer(str(project_path(model_dir)), local_files_only=True)
+        model = SentenceTransformer(str(ROOT / Path(model_dir).expanduser()), local_files_only=True)
     themes = model.encode(list(DESCRIPTIONS.values()), convert_to_tensor=True)
     papers = model.encode(texts, convert_to_tensor=True)
     scores = util.cos_sim(papers, themes).tolist()
@@ -95,11 +98,17 @@ def semantic_themes(texts, model_dir=None):
 
 
 def default_output(method, labels):
-    name = "classified_papers" if method == "keyword" else "classified_papers_semantic"
+    name = OUTPUT_FILE.stem
+    if method == "semantic":
+        name += "_semantic"
     for label in LABELS:
         if labels and label in labels:
             name += "_" + label.lower().replace(" ", "_")
-    return REBUILD_DIR / f"{name}.csv"
+    return OUTPUT_FILE.with_stem(name)
+
+
+def same_file(a, b):
+    return a.resolve() == b.resolve() or (a.exists() and b.exists() and a.samefile(b))
 
 
 def classify(input_file=PAPER_LIST, output_file=None, *, method="keyword", labels=None, model_dir=None):
@@ -110,10 +119,18 @@ def classify(input_file=PAPER_LIST, output_file=None, *, method="keyword", label
     if labels is not None and (not labels or not set(labels).issubset(LABELS)):
         raise ValueError(f"Choose one or more labels from {LABELS}.")
 
-    source = project_path(input_file)
-    target = new_output_path(output_file or default_output(method, labels), source)
+    source = ROOT / Path(input_file).expanduser()
+    target = default_output(method, labels) if output_file is None else ROOT / Path(output_file).expanduser()
+    if same_file(target, REVIEWED):
+        raise ValueError("The preserved final reviewed CSV cannot be an output.")
+    if same_file(target, source):
+        raise ValueError("Input and output must be different files.")
+    if target.is_symlink() or (output_file is not None and target.exists()):
+        raise FileExistsError(f"Choose a new --output path. Already exists: {target}")
+
     frame = pd.read_csv(source, encoding="utf-8-sig", dtype=str, keep_default_na=False)
-    validate_titles(frame)
+    if "Title" not in frame or frame["Title"].str.strip().eq("").any() or frame["Title"].duplicated().any():
+        raise ValueError("The paper list must contain non-empty, unique Title values.")
     if "Abstract" not in frame:
         raise ValueError("The paper list must contain an Abstract column.")
     if "Label" in frame and not frame["Label"].isin(LABELS).all():
@@ -134,7 +151,15 @@ def classify(input_file=PAPER_LIST, output_file=None, *, method="keyword", label
     pairs = [(title, theme) for title, themes in zip(frame["Title"], assignments, strict=True)
              for theme in themes]
     result = pd.DataFrame(pairs, columns=["Title", "Theme"])
-    write_new_csv(result, target, source)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    contents = result.to_csv(index=False).encode("utf-8")
+    if output_file is None and target.exists() and target.read_bytes() != contents:
+        backup = target.with_name(f"{target.name}.{time_ns()}.bak")
+        target.rename(backup)
+        print(f"Previous output saved to {backup}")
+    if output_file is not None or not target.exists():
+        with target.open("xb") as handle:
+            handle.write(contents)
     matched = result["Title"].nunique()
     print(f"{method}: {len(frame)} papers, {matched} with themes, "
           f"{len(frame) - matched} without themes, {len(result)} assignments")
@@ -148,7 +173,7 @@ def classify(input_file=PAPER_LIST, output_file=None, *, method="keyword", label
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", default=PAPER_LIST, help="CSV with Title and Abstract.")
-    parser.add_argument("--output", help="New CSV path. Defaults to data/output/rebuild/.")
+    parser.add_argument("--output", help="New CSV path. Defaults to data/output/.")
     parser.add_argument("--method", choices=("keyword", "semantic"), default="keyword")
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument("--labels", nargs="+", choices=LABELS, help="Include only these Label values.")
