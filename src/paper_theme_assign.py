@@ -1,0 +1,163 @@
+"""Assign themes to the March paper list by keyword or semantic similarity."""
+
+import argparse
+
+import pandas as pd
+
+from workflow_paths import (
+    PAPER_LIST, REBUILD_DIR, new_output_path, project_path, validate_titles, write_new_csv,
+)
+
+LABELS = ("Relevant", "Not Relevant", "MA", "MO")
+MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+MODEL_REVISION = "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+THRESHOLD = 0.5
+
+# Preserve the original keyword order and literal substring matching, including "mas ".
+KEYWORDS = {
+    "Agentic & multi-agent architectures": (
+        "multi-agent", "agentic", "swarm", "collaboration", "role-based",
+        "agent laboratory", "autonomous agent", "agent workflow", "mas ",
+    ),
+    "Evaluation & benchmarking": (
+        "benchmark", "evaluate", "metric", "assess", "performance",
+        "score", "ranking", "validation", "leaderboard", "dataset",
+    ),
+    "Tool-mediated experimentation": (
+        "tool", "robot", "hardware", "lab automation", "api", "execution",
+        "self-driving lab", "cactus", "instrument", "action",
+    ),
+    "Knowledge infrastructure & retrieval": (
+        "rag", "retrieval", "database", "knowledge graph", "literature",
+        "corpus", "synthesis", "search", "embedding", "context",
+    ),
+    "Surveys & roadmaps": (
+        "survey", "roadmap", "review", "landscape", "perspective",
+        "outlook", "taxonomy", "state-of-the-art", "systematic mapping",
+    ),
+    "Hypothesis & idea generation": (
+        "hypothesis", "idea generation", "novelty", "abduction", "brainstorm",
+        "inspiration", "creativity", "proposal", "discovery process",
+    ),
+    "Symbolic & formal discovery": (
+        "symbolic", "formal", "equation", "logic", "mathematical",
+        "theorem", "formula", "deduction", "verification", "falsification",
+    ),
+}
+
+DESCRIPTIONS = {
+    "Agentic & multi-agent architectures": (
+        "Agentic systems, multi-agent collaboration, role separation, agent coordination, "
+        "autonomous research agents"
+    ),
+    "Evaluation & benchmarking": (
+        "Benchmarking, evaluation metrics, performance assessment, LLM-as-a-judge, research benchmarks"
+    ),
+    "Tool-mediated experimentation": (
+        "Tool use, code execution, laboratory automation, experimental design, autonomous experimentation"
+    ),
+    "Knowledge infrastructure & retrieval": (
+        "Retrieval-augmented generation, knowledge graphs, literature retrieval, information synthesis"
+    ),
+    "Surveys & roadmaps": "Survey, roadmap, review, taxonomy, conceptual framework, agenda setting",
+    "Hypothesis & idea generation": (
+        "Hypothesis generation, idea discovery, novelty assessment, research question formulation"
+    ),
+    "Symbolic & formal discovery": (
+        "Symbolic regression, equation discovery, formal methods, mathematical discovery, interpretable models"
+    ),
+}
+
+
+def keyword_themes(text):
+    text = text.lower()
+    return [theme for theme, words in KEYWORDS.items() if any(word in text for word in words)]
+
+
+def semantic_themes(texts, model_dir=None):
+    """Encode papers in batches and compare them with the seven original descriptions."""
+    try:
+        from sentence_transformers import SentenceTransformer, util
+    except ImportError as exc:
+        raise ImportError("Install sentence-transformers for --method semantic.") from exc
+
+    if model_dir is None:
+        model = SentenceTransformer(MODEL, revision=MODEL_REVISION)
+    else:
+        model = SentenceTransformer(str(project_path(model_dir)), local_files_only=True)
+    themes = model.encode(list(DESCRIPTIONS.values()), convert_to_tensor=True)
+    papers = model.encode(texts, convert_to_tensor=True)
+    scores = util.cos_sim(papers, themes).tolist()
+    return [
+        [theme for theme, score in zip(DESCRIPTIONS, row, strict=True) if score >= THRESHOLD]
+        for row in scores
+    ]
+
+
+def default_output(method, labels):
+    name = "classified_papers" if method == "keyword" else "classified_papers_semantic"
+    for label in LABELS:
+        if labels and label in labels:
+            name += "_" + label.lower().replace(" ", "_")
+    return REBUILD_DIR / f"{name}.csv"
+
+
+def classify(input_file=PAPER_LIST, output_file=None, *, method="keyword", labels=None, model_dir=None):
+    if method not in ("keyword", "semantic"):
+        raise ValueError("Choose keyword or semantic.")
+    if model_dir is not None and method != "semantic":
+        raise ValueError("--model-dir requires --method semantic.")
+    if labels is not None and (not labels or not set(labels).issubset(LABELS)):
+        raise ValueError(f"Choose one or more labels from {LABELS}.")
+
+    source = project_path(input_file)
+    target = new_output_path(output_file or default_output(method, labels), source)
+    frame = pd.read_csv(source, encoding="utf-8-sig", dtype=str, keep_default_na=False)
+    validate_titles(frame)
+    if "Abstract" not in frame:
+        raise ValueError("The paper list must contain an Abstract column.")
+    if "Label" in frame and not frame["Label"].isin(LABELS).all():
+        raise ValueError(f"Blank or unknown Label in the paper list. Expected one of {LABELS}.")
+    if labels:
+        if "Label" not in frame:
+            raise ValueError("Filtering requires a Label column.")
+        frame = frame.loc[frame["Label"].isin(labels)]
+    if frame.empty:
+        raise ValueError("No papers selected. Check the input and --labels.")
+
+    texts = (frame["Title"] + " " + frame["Abstract"]).tolist()
+    if method == "semantic":
+        assignments = semantic_themes(texts, model_dir)
+    else:
+        assignments = map(keyword_themes, texts)
+
+    pairs = [(title, theme) for title, themes in zip(frame["Title"], assignments, strict=True)
+             for theme in themes]
+    result = pd.DataFrame(pairs, columns=["Title", "Theme"])
+    write_new_csv(result, target, source)
+    matched = result["Title"].nunique()
+    print(f"{method}: {len(frame)} papers, {matched} with themes, "
+          f"{len(frame) - matched} without themes, {len(result)} assignments")
+    counts = result["Theme"].value_counts()
+    for theme in KEYWORDS:
+        print(f"{theme}: {counts.get(theme, 0)}")
+    print(f"Saved: {target}")
+    return target
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--input", default=PAPER_LIST, help="CSV with Title and Abstract.")
+    parser.add_argument("--output", help="New CSV path. Defaults to data/output/rebuild/.")
+    parser.add_argument("--method", choices=("keyword", "semantic"), default="keyword")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--labels", nargs="+", choices=LABELS, help="Include only these Label values.")
+    selection.add_argument("--candidates-only", dest="labels", action="store_const",
+                           const=("Relevant", "MA"), help="Shortcut for --labels Relevant MA.")
+    parser.add_argument("--model-dir", help="Local MiniLM directory for offline semantic analysis.")
+    args = parser.parse_args(argv)
+    classify(args.input, args.output, method=args.method, labels=args.labels, model_dir=args.model_dir)
+
+
+if __name__ == "__main__":
+    main()
