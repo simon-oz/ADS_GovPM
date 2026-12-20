@@ -1,5 +1,35 @@
 # ADS_GovPM | 28 March 2026
 
+## Project Structure
+
+This project is organized into source scripts and data directories to facilitate a reproducible workflow for bibliographic data collection, merging, LLM-based relevance judging, and thematic analysis.
+
+```text
+ADS_GovPM/
+├── README.md                                 # Project documentation and step-by-step workflow guide
+├── requirements.txt                          # Python dependencies required to run the project (Python 3.12+)
+├── src/                                      # Source code directory containing all processing scripts
+│   ├── search_arxiv.py                       # Searches arXiv and exports results to a dated CSV file
+│   ├── merge_files.py                        # Merges arXiv, Scopus, and Web of Science exports, deduplicating by normalized title
+│   ├── relevant_judge_llms_clean.py          # Runs local LLMs (Qwen3, Qwen2.5, Phi-4) to generate relevance judgments for merged papers
+│   ├── fill_empty_author_names.py            # Populates missing author names in the relevance judgment CSV using the merged dataset
+│   ├── calculate_cohens_kappa_by_source_year.py # Calculates Cohen’s κ agreement between model judgments and human decisions
+│   └── paper_theme_assign.py                 # Assigns thematic keywords to papers and generates classification statistics
+├── data/                                     # Data directory for inputs and outputs
+│   ├── input/                                # Raw input datasets and curated paper lists
+│   │   ├── arxiv-2026-03-28.csv              # Raw arXiv search export (123 records)
+│   │   ├── scopus-2026-03-28.csv             # Raw Scopus search export (128 records)
+│   │   ├── wos-2026-03-28.csv                # Raw Web of Science search export (50 records)
+│   │   ├── paper_list-2026-03-28.csv         # Intermediate paper list
+│   │   └── paper_list-2026-03-28_labelled.csv# Final curated and labelled paper list (162 references)
+│   └── output/                               # Generated outputs from the processing pipeline
+│       ├── merged-2026-03-28.csv             # Deduplicated and merged dataset (242 records)
+│       ├── merged-2026-03-28_RJ.csv          # Merged dataset with LLM relevance judgment columns
+│       ├── merged-2026-03-28_processed_filled_RJ.csv # Final processed dataset with filled author names and human judgments
+│       ├── cohens_kappa_results_comprehensive.txt # Text file containing Cohen’s κ agreement results
+│       └── classified_papers.csv             # Final dataset with theme assignments and candidate flags
+```
+
 ## 1. Collect the three bibliographic datasets
 
 Start with **only the three CSV files below** in `data/input/`. The `data/output/` directory can be empty. Run the commands from the project root with Python 3.12 and the packages in [requirements.txt](requirements.txt).
