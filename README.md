@@ -67,7 +67,7 @@ Save this completed copy as `data/output/merged-2026-03-28_processed_filled_RJ.c
 
 ## 6. Manually curate the paper list
 
-The step manually adds human relevant judgement for each paper. A total of 83 papers are finally decided as Relevant by Human judges. Note, three papers earlier than 2022 will also be excluded from the final paper list file `data/input/paper_list-2026-03-28_labelled.csv`.
+The step manually adds human relevant judgement for each paper. A total of 84 papers are finally decided as Relevant by Human judges. Note, three papers earlier than 2022 will also be excluded from the final paper list file `data/input/paper_list-2026-03-28_labelled.csv`.
 
 This step results in the new file data/output/merged-2026-03-28_processed_filled_RJ.csv
 Current dataset therefore contains 84 screened relevant papers + 59 manually added relevant papers + 19 supporting references = 162 references
