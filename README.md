@@ -22,7 +22,7 @@ The script reads all three exports, standardises their author columns as `Author
 
 The result is `data/output/merged-2026-03-28.csv` with **242 records** plus a header. Keep this file unchanged. Step 3 uses it for model screening and Step 4 uses it to look up author names.
 
-## 3. Generate model relevance judgments
+## 3. Generate model relevance judgements
 
 ```bash
 python src/relevant_judge_llms_clean.py
@@ -57,18 +57,20 @@ Use `data/output/merged-2026-03-28_RJ_filled.csv` for Step 5 even if the script 
 
 ## 5. Record the final human decisions
 
-Open `data/output/merged-2026-03-28_RJ_filled.csv`. Check duplicate title variants before reviewing the predictions. The March review kept the `Grammar -based` version of the 2022 Samarasinghe et al. paper and removed the duplicate starting `Grammar-based`, leaving 241 records. Two more duplicated papers are "Probabilistic phase labeling and lattice refinement for autonomous materials research" and "Towards Teachable Autotelic Agents" which will be considered in next step.
+Open `data/output/merged-2026-03-28_RJ_filled.csv`. Check duplicate title variants before reviewing the predictions. The March review kept the `Grammar -based` version of the 2022 Samarasinghe et al. paper and removed the duplicate starting `Grammar-based`, leaving 241 records. Two more duplicated papers are "Probabilistic phase labelling and lattice refinement for autonomous materials research" and "Towards Teachable Autotelic Agents" which will be considered in next step.
+
+Another subtle duplicated paper is "Emergent autonomous scientific research capabilities of large language models" which although with different name with "Autonomous chemical research with large language models", the former is just a pre-print version so it will also be excluded from the final paper list.
 
 Read the model responses, title and abstract, consulting the full paper where needed. Assess whether each paper describes or evaluates agent planning, reasoning or feedback in scientific discovery. Enter `Relevant` or `Not Relevant` in `Human_judge` for every retained record. Preserve the three model response columns and both classes of human decisions.
 
-Save this completed copy as `data/output/merged-2026-03-28_processed_filled_RJ.csv` in UTF-8 CSV format. Steps 6 and 7 read this file. The final March review had 88 relevant and 153 non-relevant records. Fresh predictions and human judgments can differ.
+Save this completed copy as `data/output/merged-2026-03-28_processed_filled_RJ.csv` in UTF-8 CSV format. Steps 6 and 7 read this file. The final March review had 88 relevant and 153 non-relevant records. Fresh predictions and human judgements can differ.
 
 ## 6. Manually curate the paper list
 
-The step manually adds human relevant judgment for each paper. A total of 84 papers are finially decided as Relevant by Human judges. Note, three papers earlier than 2022 will also be excluded from the final paper list file `data/input/paper_list-2026-03-28_labelled.csv`.
+The step manually adds human relevant judgement for each paper. A total of 83 papers are finally decided as Relevant by Human judges. Note, three papers earlier than 2022 will also be excluded from the final paper list file `data/input/paper_list-2026-03-28_labelled.csv`.
 
 This step results in the new file data/output/merged-2026-03-28_processed_filled_RJ.csv
-Current dataset therefore contains 84 screened relevant papers + 60 manually added relevant papers + 19 supporting references = 163 references
+Current dataset therefore contains 84 screened relevant papers + 59 manually added relevant papers + 19 supporting references = 162 references
 
 ## 7. Calculate Cohen’s κ
 
@@ -86,7 +88,7 @@ Save the manually curated list as `data/input/paper_list-2026-03-28_labelled.csv
 | Label | Origin | March references | Discovery candidate |
 | --- | --- | ---: | --- |
 | `Relevant` | Screened papers retained in Step 6 | 84 | Yes |
-| `MA` | Manually added discovery papers | 60 | Yes |
+| `MA` | Manually added discovery papers | 59 | Yes |
 | `MO` | Manually added supporting references | 19 | No |
 
 ## 9. Calculate theme statistics
@@ -103,9 +105,9 @@ For each theme, `AllPapersWithTheme` and `CandidatesWithTheme` give the two pape
 
 | March results | All references | Discovery candidates |
 | --- | ---: | ---: |
-| Papers | 163 | 144 |
-| Papers with at least one theme | 159 | 143 |
+| Papers | 162 | 143 |
+| Papers with at least one theme | 158 | 142 |
 | Papers without a theme | 4 | 1 |
-| Theme assignments | 561 | 517 |
+| Theme assignments | 558 | 514 |
 
 A paper can match several themes. Papers without matches count towards the paper totals and have no assignment rows in the CSV.
