@@ -1,49 +1,36 @@
-"""
-File: relevance_judging.py
+"""Screen the Step 2 merge with three models and prepare a CSV for author lookup."""
 
-Purpose
--------
-This script performs large‑scale relevance classification on research papers
-using one or more large language models (LLMs). It loads a model pipeline,
-builds prompts for each paper, runs batched inference with chat templates,
-and appends the model’s relevance judgment to the dataset.
-
-The script supports:
-- GPU memory cleanup between model loads
-- Automatic batch‑size selection based on available VRAM
-- Prompt construction for each paper (title, abstract, keywords)
-- Batched inference with chat templates
-- Processing multiple input files
-- Saving results to data/output/ (consistent with merge_files.py)
-
-Folder structure
-----------------
-project_root/
-│
-├── data/
-│   ├── input/      # Raw input files
-│   └── output/     # Processed + relevance‑annotated files
-└── src/
-    └── relevance_judging.py
-"""
-
-import os
-import gc
 import ctypes
+import gc
+import os
+from pathlib import Path
+from shutil import copy2
+from tempfile import TemporaryDirectory
+from time import time_ns
 from typing import List
 
-import pandas as pd
-from tqdm import tqdm
-import torch
-from transformers import (
-    AutoTokenizer,
-    AutoModelForCausalLM,
-    pipeline,
-)
-
-# Ensure CUDA devices are ordered consistently
+# Set device visibility before importing PyTorch.
 os.environ["CUDA_DEVICE_ORDER"] = "PCI_BUS_ID"
 os.environ["CUDA_VISIBLE_DEVICES"] = "0,1"
+
+import pandas as pd
+import torch
+from tqdm import tqdm
+from transformers import AutoModelForCausalLM, AutoTokenizer, pipeline
+
+
+OUTPUT_DIR = Path(__file__).resolve().parents[1] / "data" / "output"
+INPUT_FILE = OUTPUT_DIR / "merged-2026-03-28.csv"
+OUTPUT_FILE = OUTPUT_DIR / "merged-2026-03-28_RJ.csv"
+TOPIC = '"agentic autonomous discovery" OR "Automated knowledge discovery with agent"'
+
+# Keep the column names used by the agreement calculation in Step 7.
+# Phi-4 needs room to finish reasoning before it gives its decision.
+MODELS = (
+    ("Qwen/Qwen3-30B-A3B", "Relevance_qwen3-30b-a3b-it", 128),
+    ("Qwen/Qwen2.5-14B-Instruct", "Relevance_qwen2.5-14b-it", 128),
+    ("microsoft/Phi-4-reasoning", "Relevance_phi-4-15b", 4096),
+)
 
 
 # ---------------------------------------------------------
@@ -80,6 +67,9 @@ def choose_batch_size(model_name: str) -> int:
     Choose an appropriate batch size based on available VRAM and model size.
     """
     free = get_free_vram_gb()
+
+    if "phi-4-reasoning" in model_name.lower():
+        return 1
 
     if "30b" in model_name.lower():
         if free > 20:
@@ -128,14 +118,13 @@ def load_model(model_path: str):
         model_path,
         device_map="auto",
         trust_remote_code=True,
-        torch_dtype="auto",
+        dtype="auto",
     )
 
     return pipeline(
         task="text-generation",
         model=model,
         tokenizer=tokenizer,
-        device_map="auto"
     )
 
 
@@ -240,184 +229,88 @@ def run_batch_inference(
         final_inputs = []
         for p in batch_raw_prompts:
             messages = [{"role": "user", "content": p}]
-            if hasattr(pipe.tokenizer, "apply_chat_template"):
+            if getattr(pipe.tokenizer, "chat_template", None):
                 formatted = pipe.tokenizer.apply_chat_template(
                     messages,
                     tokenize=False,
-                    add_generation_prompt=True
+                    add_generation_prompt=True,
+                    enable_thinking=False,  # Qwen3 can return its decision directly.
                 )
             else:
                 formatted = p
             final_inputs.append(formatted)
 
-        # Run inference
-        try:
-            batch_outputs = pipe(
-                final_inputs,
-                max_new_tokens=max_new_tokens,
-                do_sample=False,
-                temperature=None,
-                return_full_text=False
-            )
-        except Exception:
-            batch_outputs = pipe(
-                final_inputs,
-                max_new_tokens=max_new_tokens,
-                do_sample=False
-            )
-
+        batch_outputs = pipe(
+            final_inputs,
+            max_new_tokens=max_new_tokens,
+            do_sample=False,
+            return_full_text=False,
+        )
         if isinstance(batch_outputs, dict):
             batch_outputs = [batch_outputs]
+        if len(batch_outputs) != len(final_inputs):
+            raise ValueError(f"Expected one response per paper in batch starting at record {i + 1}.")
 
-        for original_prompt, out in zip(final_inputs, batch_outputs):
+        for out in batch_outputs:
             if isinstance(out, list):
                 out = out[0]
-            generated_text = out.get("generated_text") or out.get("text")
-            outputs.append(generated_text.strip())
+            text = (out.get("generated_text") or out.get("text") or "").strip()
+            if not text:
+                raise ValueError(f"Empty model response for record {len(outputs) + 1}.")
+            # Keep the final response and reason, without a completed thinking block.
+            answer = text.rpartition("</think>")[2].strip()
+            outputs.append(answer or text)
 
     return outputs
 
 
-# ---------------------------------------------------------
-# Relevance judging for a single file
-# ---------------------------------------------------------
-def judge_relevance(
-    input_filename: str,
-    pipe,
-    model_path: str,
-    topic: str,
-) -> pd.DataFrame:
-    """
-    Judge relevance of papers in a given file using a single model.
-
-    Parameters
-    ----------
-    input_filename : str
-        Filename inside data/output/ (because this file is produced earlier).
-    pipe : transformers.Pipeline
-        Loaded model pipeline.
-    model_path : str
-        Path to the model directory.
-    topic : str
-        Topic string for relevance judgment.
-
-    Returns
-    -------
-    pd.DataFrame
-        DataFrame with a new relevance column.
-    """
-    input_file_abs = os.path.join(root_path, "output", input_filename)
-    ext = os.path.splitext(input_filename)[1].lower()
-
-    if ext == ".csv":
-        df = pd.read_csv(input_file_abs)
-    elif ext in [".xls", ".xlsx"]:
-        df = pd.read_excel(input_file_abs)
-    else:
-        raise ValueError(f"Unsupported file type: {ext}")
-
-    df = df.fillna("")
-
-    # Normalize title column
-    possible_title_cols = ["Title", "Article Title"]
-    found_cols = [c for c in possible_title_cols if c in df.columns]
-
-    if len(found_cols) == 0:
-        raise ValueError("No Title or Article Title column found.")
-    if len(found_cols) > 1:
-        raise ValueError("Ambiguous: multiple title columns found.")
-
-    df = df.rename(columns={found_cols[0]: "Title"})
-
-    prompts = build_prompts(df, topic)
-    batch_size = choose_batch_size(model_path)
-    answers = run_batch_inference(pipe, prompts, batch_size=batch_size)
-
-    model_name = os.path.basename(model_path)
-    df[f"Relevance_{model_name}"] = answers
-
-    return df
+def save_predictions(records: pd.DataFrame) -> None:
+    """Publish the complete CSV in one operation and preserve any previous run."""
+    with TemporaryDirectory(dir=OUTPUT_DIR) as temp:
+        pending = Path(temp) / OUTPUT_FILE.name
+        records.to_csv(pending, index=False, encoding="utf-8")
+        if OUTPUT_FILE.exists() and OUTPUT_FILE.read_bytes() != pending.read_bytes():
+            backup = OUTPUT_FILE.with_name(f"{OUTPUT_FILE.name}.{time_ns()}.bak")
+            copy2(OUTPUT_FILE, backup)
+            print(f"Previous output saved to {backup}")
+        pending.replace(OUTPUT_FILE)
+    print(f"Saved {len(records)} records to {OUTPUT_FILE}")
 
 
-# ---------------------------------------------------------
-# Process a single file
-# ---------------------------------------------------------
-def process_file(
-    root_path: str,
-    input_file: str,
-    pipe,
-    model_path: str,
-    topic: str,
-) -> None:
-    """
-    Process a single input file and save results to data/output/.
+def main() -> None:
+    if not INPUT_FILE.is_file():
+        raise FileNotFoundError(f"Run Step 2 (python src/merge_files.py) to create {INPUT_FILE}")
+    records = pd.read_csv(INPUT_FILE, dtype=str, keep_default_na=False, encoding="utf-8-sig")
+    required = {"Title", "Abstract", "Author Keywords", "Author full names"}
+    missing = required.difference(records.columns)
+    if missing:
+        raise ValueError(f"Missing columns in {INPUT_FILE}: {sorted(missing)}")
+    if records.empty:
+        raise ValueError(f"No records in {INPUT_FILE}")
 
-    Parameters
-    ----------
-    root_path : str
-        Base directory containing data/input/ and data/output/.
-    input_file : str
-        Filename inside data/output/ (because this is a processed file).
-    pipe : transformers.Pipeline
-        Loaded model pipeline.
-    model_path : str
-        Path to the model directory.
-    topic : str
-        Topic string for relevance judgment.
-    """
-    output_file_abs = input_file.replace(".", "_RJ.")
-
-    df = judge_relevance(input_file, pipe, model_path, topic)
-
-    ext = os.path.splitext(input_file)[1].lower()
-
-    if ext == ".csv":
-        df.to_csv(output_file_abs, index=False)
-    elif ext in [".xls", ".xlsx"]:
-        if ext == ".xls":
-            df.to_excel(output_file_abs.replace(".xls", ".xlsx"), index=False)
-        else:
-            df.to_excel(output_file_abs, index=False)
-    else:
-        raise ValueError("Output must be CSV or Excel.")
-
-    print(f"Saved: {output_file_abs}")
-
-
-# ---------------------------------------------------------
-# Main execution
-# ---------------------------------------------------------
-root_path = os.path.join(
-    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-    "data"
-)
-
-if __name__ == "__main__":
-
-    models: List[str] = [
-        "Qwen/Qwen3-30B-A3B",
-        "Qwen/Qwen2.5-14B-Instruct",
-        "microsoft/Phi-4-reasoning",
-    ]
-
-    topic = '"agentic autonomous discovery" OR "Automated knowledge discovery with agent"'
-
-    # IMPORTANT:
-    # This file is produced earlier and stored in data/output/
-    input_output_files = [
-        "merged-2026-03-28_processed_filled.csv"
-    ]
-
-    for model_path in models:
+    prompts = build_prompts(records, TOPIC)
+    records["Human_judge"] = ""
+    for model_path, column, max_tokens in MODELS:
         print(f"\n=== Loading model: {model_path} ===")
         pipe = load_model(model_path)
+        try:
+            records[column] = run_batch_inference(
+                pipe, prompts, max_new_tokens=max_tokens, batch_size=choose_batch_size(model_path)
+            )
+        finally:
+            del pipe
+            full_cuda_reset()
 
-        for file_path in input_output_files:
-            print(f"\n--- Processing file: {file_path} with model: {model_path} ---")
-            process_file(root_path, file_path, pipe, model_path, topic)
+        decision = r"(?im)^[ \t]*Relevance:[ \t]*(?:Not )?Relevant[.!]?[ \t]*$"
+        valid = records[column].str.count(decision).eq(1) & ~records[column].str.contains(
+            "<think>", regex=False
+        )
+        if not valid.all():
+            numbers = (records.index[~valid] + 1).tolist()
+            print(f"Warning: check {column} for incomplete or unrecognised responses in records {numbers}")
 
-        print(f"\n=== Unloading model: {model_path} ===")
-        del pipe
-        gc.collect()
-        full_cuda_reset()
-        torch.cuda.synchronize()
+    save_predictions(records)
+
+
+if __name__ == "__main__":
+    main()

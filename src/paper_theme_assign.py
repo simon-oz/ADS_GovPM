@@ -1,4 +1,4 @@
-"""Assign themes to the March paper list by keyword or semantic similarity."""
+"""Assign themes once and compare all references with discovery candidates."""
 
 import argparse
 from pathlib import Path
@@ -12,6 +12,7 @@ OUTPUT_FILE = ROOT / "data/output/classified_papers.csv"
 REVIEWED = ROOT / "data/output/merged-2026-03-28_processed_filled_RJ.csv"
 
 LABELS = ("Relevant", "Not Relevant", "MA", "MO")
+CANDIDATE_LABELS = ("Relevant", "MA")
 MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 MODEL_REVISION = "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
 THRESHOLD = 0.5
@@ -111,6 +112,19 @@ def same_file(a, b):
     return a.resolve() == b.resolve() or (a.exists() and b.exists() and a.samefile(b))
 
 
+def summarise(papers, assignments):
+    """Include papers with no matching themes in the paper totals."""
+    matched = assignments["Title"].nunique()
+    counts = assignments["Theme"].value_counts()
+    return {
+        "Papers": len(papers),
+        "Papers with themes": matched,
+        "Papers without themes": len(papers) - matched,
+        "Theme assignments": len(assignments),
+        **{theme: counts.get(theme, 0) for theme in KEYWORDS},
+    }
+
+
 def classify(input_file=PAPER_LIST, output_file=None, *, method="keyword", labels=None, model_dir=None):
     if method not in ("keyword", "semantic"):
         raise ValueError("Choose keyword or semantic.")
@@ -133,6 +147,8 @@ def classify(input_file=PAPER_LIST, output_file=None, *, method="keyword", label
         raise ValueError("The paper list must contain non-empty, unique Title values.")
     if "Abstract" not in frame:
         raise ValueError("The paper list must contain an Abstract column.")
+    if "Label" not in frame and same_file(source, PAPER_LIST):
+        raise ValueError("The labelled paper list needs a Label column to identify candidates.")
     if "Label" in frame and not frame["Label"].isin(LABELS).all():
         raise ValueError(f"Blank or unknown Label in the paper list. Expected one of {LABELS}.")
     if labels:
@@ -151,6 +167,18 @@ def classify(input_file=PAPER_LIST, output_file=None, *, method="keyword", label
     pairs = [(title, theme) for title, themes in zip(frame["Title"], assignments, strict=True)
              for theme in themes]
     result = pd.DataFrame(pairs, columns=["Title", "Theme"])
+    group = "Selected papers" if labels else "All papers"
+    summary = pd.DataFrame({group: summarise(frame, result)})
+
+    # Derive the candidate subset from the same assignments, including for semantic runs.
+    if labels is None and "Label" in frame:
+        result["Label"] = result["Title"].map(frame.set_index("Title")["Label"])
+        result["IsCandidate"] = result["Label"].isin(CANDIDATE_LABELS)
+        candidates = frame.loc[frame["Label"].isin(CANDIDATE_LABELS)]
+        summary["Candidates"] = summarise(candidates, result.loc[result["IsCandidate"]])
+        result["AllPapersWithTheme"] = result["Theme"].map(summary["All papers"])
+        result["CandidatesWithTheme"] = result["Theme"].map(summary["Candidates"])
+
     target.parent.mkdir(parents=True, exist_ok=True)
     contents = result.to_csv(index=False).encode("utf-8")
     if output_file is None and target.exists() and target.read_bytes() != contents:
@@ -160,25 +188,21 @@ def classify(input_file=PAPER_LIST, output_file=None, *, method="keyword", label
     if output_file is not None or not target.exists():
         with target.open("xb") as handle:
             handle.write(contents)
-    matched = result["Title"].nunique()
-    print(f"{method}: {len(frame)} papers, {matched} with themes, "
-          f"{len(frame) - matched} without themes, {len(result)} assignments")
-    counts = result["Theme"].value_counts()
-    for theme in KEYWORDS:
-        print(f"{theme}: {counts.get(theme, 0)}")
+    print(f"Theme assignment method: {method}")
+    print(summary.to_string())
     print(f"Saved: {target}")
     return target
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", default=PAPER_LIST, help="CSV with Title and Abstract.")
+    parser.add_argument("--input", default=PAPER_LIST, help="CSV with Title, Abstract and Label for both groups.")
     parser.add_argument("--output", help="New CSV path. Defaults to data/output/.")
     parser.add_argument("--method", choices=("keyword", "semantic"), default="keyword")
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument("--labels", nargs="+", choices=LABELS, help="Include only these Label values.")
     selection.add_argument("--candidates-only", dest="labels", action="store_const",
-                           const=("Relevant", "MA"), help="Shortcut for --labels Relevant MA.")
+                           const=CANDIDATE_LABELS, help="Optional export of only Relevant and MA assignments.")
     parser.add_argument("--model-dir", help="Local MiniLM directory for offline semantic analysis.")
     args = parser.parse_args(argv)
     classify(args.input, args.output, method=args.method, labels=args.labels, model_dir=args.model_dir)

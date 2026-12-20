@@ -25,13 +25,23 @@ The result is `data/output/merged-2026-03-28.csv` with **242 records** plus a he
 ## 3. Generate model relevance judgments
 
 ```bash
-python src/relevant_judge_llms_clean.py \
-    --input data/output/merged-2026-03-28.csv
+python src/relevant_judge_llms_clean.py
 ```
 
-Each of the three models receives the title, the first 350 characters of the abstract and the author keywords. The script carries the 242 merged records and their author fields into `data/output/merged-2026-03-28_RJ.csv`. It adds three `Relevance_*` response columns and a blank `Human_judge` column for Step 5.
+The script reads `data/output/merged-2026-03-28.csv` from Step 2 without any command-line arguments. Each model receives the title, the first 350 characters of the abstract and the author keywords for each paper.
 
-The first run downloads any missing models. The script excludes NVIDIA T1000 GPUs in both CUDA modes. The default `--device auto` uses the remaining visible GPUs when available and can put some layers on the CPU. The script prints the placement for each model. Append `--device cuda` to require GPU use or `--device cpu` to run on the CPU.
+The script downloads any missing models and runs them one at a time. It can use CUDA devices `0` and `1` in PCI bus order, with CPU offloading as needed. Both Qwen models allow up to 128 new tokens per paper, with thinking disabled for Qwen3. Phi-4 allows up to 4,096 tokens to finish reasoning and give its decision.
+
+After all three models finish, the script saves `data/output/merged-2026-03-28_RJ.csv` for Step 4. It keeps all **242 records** in their original order, preserves the original fields and adds four columns.
+
+| Column | Contents |
+| --- | --- |
+| `Relevance_qwen3-30b-a3b-it` | Response from `Qwen/Qwen3-30B-A3B` |
+| `Relevance_qwen2.5-14b-it` | Response from `Qwen/Qwen2.5-14B-Instruct` |
+| `Relevance_phi-4-15b` | Response from `microsoft/Phi-4-reasoning` |
+| `Human_judge` | Leave blank until the human review in Step 5. |
+
+Each model column holds the final response, including the reason. Check any records flagged in the terminal for a missing or ambiguous decision before calculating agreement. If a rerun changes the output, the script keeps the previous CSV alongside it with a timestamp and a `.bak` extension.
 
 ## 4. Fill missing author names
 
@@ -47,7 +57,7 @@ Use `data/output/merged-2026-03-28_RJ_filled.csv` for Step 5 even if the script 
 
 ## 5. Record the final human decisions
 
-Open `data/output/merged-2026-03-28_RJ_filled.csv`. Check duplicate title variants before reviewing the predictions. The March review kept the `Grammar -based` version of the 2022 Samarasinghe et al. paper and removed the duplicate starting `Grammar-based`, leaving 241 records.
+Open `data/output/merged-2026-03-28_RJ_filled.csv`. Check duplicate title variants before reviewing the predictions. The March review kept the `Grammar -based` version of the 2022 Samarasinghe et al. paper and removed the duplicate starting `Grammar-based`, leaving 241 records. Two more duplicated papers are "Probabilistic phase labeling and lattice refinement for autonomous materials research" and "Towards Teachable Autotelic Agents" which will be considered in next step.
 
 Read the model responses, title and abstract, consulting the full paper where needed. Assess whether each paper describes or evaluates agent planning, reasoning or feedback in scientific discovery. Enter `Relevant` or `Not Relevant` in `Human_judge` for every retained record. Preserve the three model response columns and both classes of human decisions.
 
@@ -55,10 +65,10 @@ Save this completed copy as `data/output/merged-2026-03-28_processed_filled_RJ.c
 
 ## 6. Manually curate the paper list
 
-The step manually adds human relevant judgment for each paper. A total of 86 papers are finially decided as Relevant by Human judges.  
+The step manually adds human relevant judgment for each paper. A total of 84 papers are finially decided as Relevant by Human judges. Note, three papers earlier than 2022 will also be excluded from the final paper list file `data/input/paper_list-2026-03-28_labelled.csv`.
 
 This step results in the new file data/output/merged-2026-03-28_processed_filled_RJ.csv
-
+Current dataset therefore contains 84 screened relevant papers + 60 manually added relevant papers + 19 supporting references = 163 references
 
 ## 7. Calculate Cohen’s κ
 
@@ -69,27 +79,33 @@ python src/calculate_cohens_kappa_by_source_year.py
 The script compares each model with the human decisions on all records retained in Step 5. It writes `data/output/cohens_kappa_results_comprehensive.txt` with overall, source and post-2023 comparisons. If a response is flagged, check that it contains a single explicit decision such as `Relevance: Relevant` or `Relevance: Not Relevant`.
 
 
-## 8. Manually create a final paper list with provenance tag
+## 8. Prepare the labelled paper list
 
+Save the manually curated list as `data/input/paper_list-2026-03-28_labelled.csv` in UTF-8. Use one row per reference with a unique `Title`, its `Abstract` and a `Label`. The March file also includes `Publication Year` and `Author`.
 
-Create the following two UTF-8 CSV files **at this step**. Use one row per reference and the same unique `Title` values in both. The authors added 60 discovery candidates and 19 supporting references, yielding **164 references** in total and **145 discovery candidates**. Reproducing these counts depends on the manual selections.
-
-| File to create | Required columns | What to enter |
-| --- | --- | --- |
-| `data/input/paper_list-2026-03-28.csv` | `Title`, `Abstract` | The curated title and abstract for each reference, including additions. |
-| `data/input/paper_list-2026-03-28_labels.csv` | `Title`, `ReviewedTitle`, `Label` | For screened entries, copy the exact Step 5 title into `ReviewedTitle` and the human decision into `Label`. For additions, leave `ReviewedTitle` blank and use `MA` or `MO` to represent the paper is about ASD or othe topics. |
-
+| Label | Origin | March references | Discovery candidate |
+| --- | --- | ---: | --- |
+| `Relevant` | Screened papers retained in Step 6 | 84 | Yes |
+| `MA` | Manually added discovery papers | 60 | Yes |
+| `MO` | Manually added supporting references | 19 | No |
 
 ## 9. Calculate theme statistics
 
 ```bash
 python src/paper_theme_assign.py
-python src/paper_theme_assign.py --candidates-only
 ```
 
-Both commands read `data/output/selected_references.csv` from Step 6. The script searches titles and abstracts using seven keyword lists and writes one row per matching theme. A reference can match several themes.
+Run this command once from the project root. It reads the labelled CSV from Step 8, searches each title and abstract using the seven keyword lists, and saves both groups in `data/output/classified_papers.csv`.
 
-| Output in `data/output/` | Group | March references | March assignments |
-| --- | --- | ---: | ---: |
-| `classified_papers.csv` | All selected references | 164 | 563 |
-| `classified_candidates.csv` | Screened positives and `MA` | 145 | 519 |
+Each row is one `Title` and `Theme` assignment. Keep all rows for the full list, or filter `IsCandidate` to `True` for papers labelled `Relevant` or `MA`. The `Label` column preserves the source label.
+
+For each theme, `AllPapersWithTheme` and `CandidatesWithTheme` give the two paper counts side by side. These counts repeat on each row for that theme. Read them once per theme. The terminal also shows the counts for all seven themes, including any with zero matches.
+
+| March results | All references | Discovery candidates |
+| --- | ---: | ---: |
+| Papers | 163 | 144 |
+| Papers with at least one theme | 159 | 143 |
+| Papers without a theme | 4 | 1 |
+| Theme assignments | 561 | 517 |
+
+A paper can match several themes. Papers without matches count towards the paper totals and have no assignment rows in the CSV.
