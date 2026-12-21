@@ -27,7 +27,8 @@ ADS_GovPM/
 │       ├── merged-2026-03-28_RJ.csv          # Merged dataset with LLM relevance judgment columns
 │       ├── merged-2026-03-28_processed_filled_RJ.csv # Reviewed records for agreement analysis (88 relevant, 152 non-relevant)
 │       ├── cohens_kappa_results_comprehensive.txt # Text file containing Cohen’s κ agreement results
-│       └── classified_papers.csv             # Final dataset with theme assignments and candidate flags
+│       ├── classified_papers.csv             # Theme assignments and candidate flags
+│       └── classified_papers_summary.txt     # Paper totals and counts for each theme
 ```
 
 ## 1. Collect the three bibliographic datasets
@@ -147,17 +148,25 @@ To cross-check the final list against `data/input/paper_list-2026-03-28.csv`, co
 python src/paper_theme_assign.py
 ```
 
-Run this command once from the project root. It reads the labelled CSV from Step 8, searches each title and abstract using the seven keyword lists, and saves both groups in `data/output/classified_papers.csv`.
+Run this command once from the project root. The script reads `data/input/paper_list-2026-03-28_labelled.csv` from Step 8 and searches each title and abstract using seven keyword lists.
 
-Each row is one `Title` and `Theme` assignment. Keep all rows for the full list, or filter `IsCandidate` to `True` for papers labelled `Relevant` or `MA`. The `Label` column preserves the source label.
+Matching is case-insensitive. Each keyword or phrase must start at a word boundary. For example, `search` matches `search` and `searching` but skips `research`. A paper counts once per matching theme, even when several keywords match the same theme.
 
-For each theme, `AllPapersWithTheme` and `CandidatesWithTheme` give the two paper counts side by side. These counts repeat on each row for that theme. Read them once per theme. The terminal also shows the counts for all seven themes, including any with zero matches.
+- [classified_papers.csv](data/output/classified_papers.csv) contains one row per `Title` and `Theme` assignment. The `AllPapersWithTheme` and `CandidatesWithTheme` counts repeat for each row of the same theme. Read each count once per theme.
+- [classified_papers_summary.txt](data/output/classified_papers_summary.txt) saves the terminal output for all references and discovery candidates. Papers with no matches count towards the paper totals and have no assignment rows in the CSV.
 
-| March results | All references | Discovery candidates |
-| --- | ---: | ---: |
-| Papers | 162 | 143 |
-| Papers with at least one theme | 158 | 142 |
-| Papers without a theme | 4 | 1 |
-| Theme assignments | 558 | 514 |
+To reproduce **Table 1**, use the `Candidates` column in the summary or filter the CSV to `IsCandidate = True` (labels `Relevant` and `MA`). For the database-only comparison, filter to `Label = Relevant` and count rows by `Theme`. Divide each theme count by 143 or 84, respectively, and report percentages to one decimal place. A paper can contribute to several themes, so the percentages can sum to more than 100%.
 
-The script matches literal substrings, so a keyword can occur inside a longer word (for example, `search` in `research`). A paper can match several themes. Papers without matches count towards the paper totals and have no assignment rows in the CSV.
+| March results | All references | Discovery candidates | Database-derived candidates |
+| --- | ---: | ---: | ---: |
+| Papers | 162 | 143 | 84 |
+| Papers with at least one theme | 156 | 141 | 84 |
+| Papers without a theme | 6 | 2 | 0 |
+| Theme assignments | 476 | 440 | 261 |
+| Agentic & multi-agent architectures | 72 | 72 | 43 |
+| Evaluation & benchmarking | 103 | 93 | 56 |
+| Tool-mediated experimentation | 67 | 63 | 33 |
+| Knowledge infrastructure & retrieval | 89 | 80 | 47 |
+| Hypothesis & idea generation | 29 | 29 | 20 |
+| Surveys & roadmaps | 78 | 67 | 38 |
+| Symbolic & formal discovery | 38 | 36 | 24 |

@@ -1,6 +1,7 @@
 """Assign themes once and compare all references with discovery candidates."""
 
 import argparse
+import re
 from pathlib import Path
 from time import time_ns
 
@@ -17,7 +18,7 @@ MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 MODEL_REVISION = "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
 THRESHOLD = 0.5
 
-# Preserve the original keyword order and literal substring matching, including "mas ".
+# Preserve the original keyword order and the trailing space in "mas ".
 KEYWORDS = {
     "Agentic & multi-agent architectures": (
         "multi-agent", "agentic", "swarm", "collaboration", "role-based",
@@ -49,6 +50,12 @@ KEYWORDS = {
     ),
 }
 
+# A boundary only on the left allows "searching" but excludes "research".
+KEYWORD_PATTERNS = {
+    theme: re.compile(r"\b(?:" + "|".join(re.escape(word) for word in words) + ")")
+    for theme, words in KEYWORDS.items()
+}
+
 DESCRIPTIONS = {
     "Agentic & multi-agent architectures": (
         "Agentic systems, multi-agent collaboration, role separation, agent coordination, "
@@ -75,7 +82,7 @@ DESCRIPTIONS = {
 
 def keyword_themes(text):
     text = text.lower()
-    return [theme for theme, words in KEYWORDS.items() if any(word in text for word in words)]
+    return [theme for theme, pattern in KEYWORD_PATTERNS.items() if pattern.search(text)]
 
 
 def semantic_themes(texts, model_dir=None):
@@ -135,12 +142,14 @@ def classify(input_file=PAPER_LIST, output_file=None, *, method="keyword", label
 
     source = ROOT / Path(input_file).expanduser()
     target = default_output(method, labels) if output_file is None else ROOT / Path(output_file).expanduser()
-    if same_file(target, REVIEWED):
-        raise ValueError("The preserved final reviewed CSV cannot be an output.")
-    if same_file(target, source):
-        raise ValueError("Input and output must be different files.")
-    if target.is_symlink() or (output_file is not None and target.exists()):
-        raise FileExistsError(f"Choose a new --output path. Already exists: {target}")
+    summary_file = target.with_name(f"{target.stem}_summary.txt")
+    for path in (target, summary_file):
+        if same_file(path, REVIEWED):
+            raise ValueError("The preserved final reviewed CSV cannot be an output.")
+        if same_file(path, source):
+            raise ValueError("Input and output must be different files.")
+        if path.is_symlink() or (output_file is not None and path.exists()):
+            raise FileExistsError(f"Choose a new --output path. Already exists: {path}")
 
     frame = pd.read_csv(source, encoding="utf-8-sig", dtype=str, keep_default_na=False)
     if "Title" not in frame or frame["Title"].str.strip().eq("").any() or frame["Title"].duplicated().any():
@@ -181,23 +190,33 @@ def classify(input_file=PAPER_LIST, output_file=None, *, method="keyword", label
 
     target.parent.mkdir(parents=True, exist_ok=True)
     contents = result.to_csv(index=False).encode("utf-8")
+    # Keep the saved report portable when sharing the project.
+    display = target.relative_to(ROOT) if target.is_relative_to(ROOT) else target
+    lines = []
     if output_file is None and target.exists() and target.read_bytes() != contents:
         backup = target.with_name(f"{target.name}.{time_ns()}.bak")
         target.rename(backup)
-        print(f"Previous output saved to {backup}")
+        lines.append(f"Previous output saved to {display.with_name(backup.name)}")
     if output_file is not None or not target.exists():
         with target.open("xb") as handle:
             handle.write(contents)
-    print(f"Theme assignment method: {method}")
-    print(summary.to_string())
-    print(f"Saved: {target}")
+    lines.extend([
+        f"Theme assignment method: {method}",
+        summary.to_string(),
+        f"Saved: {display}",
+        f"Summary: {display.with_name(summary_file.name)}",
+    ])
+    report = "\n".join(lines) + "\n"
+    with summary_file.open("w" if output_file is None else "x", encoding="utf-8") as handle:
+        handle.write(report)
+    print(report, end="")
     return target
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", default=PAPER_LIST, help="CSV with Title, Abstract and Label for both groups.")
-    parser.add_argument("--output", help="New CSV path. Defaults to data/output/.")
+    parser.add_argument("--output", help="New CSV path. A matching <stem>_summary.txt is saved alongside it.")
     parser.add_argument("--method", choices=("keyword", "semantic"), default="keyword")
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument("--labels", nargs="+", choices=LABELS, help="Include only these Label values.")
