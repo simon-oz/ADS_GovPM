@@ -112,7 +112,7 @@ Save this completed copy as `data/output/merged-2026-03-28_processed_filled_RJ.c
 
 ### 6.1 Manual paper monitoring
 
-Manual paper collecting started from  2023-12-22 through Huggingface Daily Papers, Nature Briefings, and Google Scholar Alert with terms (natural language processing/understanding, large language models). The database screening was completed on 28 March 2026, same day as that of WOS, Scopus and arXiv search. Total manual monitored paper is 315 as on 28 March 2025. The literature collection has continued since then, and all are listed in https://github.com/simon-oz/ADS_GovPM/blob/main/Literature.md up to today. The 60 manually included studies are marked as MA label in paper_list-2026-03-28_labelled.csv, which is already included in the Zenodo deposit. A later review further removed one pre-printed duplicated paper, results in 59 in total.
+Manual paper collecting started from  2023-12-22 through Huggingface Daily Papers, Nature Briefings, and Google Scholar Alert with terms (natural language processing/understanding, large language models). The database screening was completed on 28 March 2026, same day as that of WOS, Scopus and arXiv search. Total manual monitored paper is 315 as on 28 March 2026. The literature collection has continued since then, and all are listed in https://github.com/simon-oz/ADS_GovPM/blob/main/Literature.md up to today. The 60 manually included studies are marked as MA label in paper_list-2026-03-28_labelled.csv, which is already included in the Zenodo deposit. A later review further removed one pre-printed duplicated paper, results in 59 in total.
 
 ### 6.2 Paper list curate
 Work from the 88 records marked `Relevant` in Step 5. Keep the full reviewed CSV unchanged for Step 7.
