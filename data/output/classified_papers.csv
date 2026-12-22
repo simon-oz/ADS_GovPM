@@ -1,559 +1,477 @@
 Title,Theme,Label,IsCandidate,AllPapersWithTheme,CandidatesWithTheme
-"""Turing Tests"" For An AI Scientist",Evaluation & benchmarking,Relevant,True,106,95
-"""Turing Tests"" For An AI Scientist",Knowledge infrastructure & retrieval,Relevant,True,135,124
+"""Turing Tests"" For An AI Scientist",Evaluation & benchmarking,Relevant,True,103,93
 """Turing Tests"" For An AI Scientist",Hypothesis & idea generation,Relevant,True,29,29
-"""Turing Tests"" For An AI Scientist",Symbolic & formal discovery,Relevant,True,51,47
+"""Turing Tests"" For An AI Scientist",Symbolic & formal discovery,Relevant,True,38,36
 A Grassroots Network and Community Roadmap for Interconnected Autonomous Science Laboratories for Accelerated Discovery,Agentic & multi-agent architectures,Relevant,True,72,72
-A Grassroots Network and Community Roadmap for Interconnected Autonomous Science Laboratories for Accelerated Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-A Grassroots Network and Community Roadmap for Interconnected Autonomous Science Laboratories for Accelerated Discovery,Surveys & roadmaps,Relevant,True,79,68
+A Grassroots Network and Community Roadmap for Interconnected Autonomous Science Laboratories for Accelerated Discovery,Surveys & roadmaps,Relevant,True,78,67
 A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives,Agentic & multi-agent architectures,Relevant,True,72,72
-A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives,Evaluation & benchmarking,Relevant,True,106,95
-A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives,Tool-mediated experimentation,Relevant,True,86,79
-A2SD: Accelerating Scientific Innovation Through Autonomous Discovery Systems,Tool-mediated experimentation,Relevant,True,86,79
-A2SD: Accelerating Scientific Innovation Through Autonomous Discovery Systems,Knowledge infrastructure & retrieval,Relevant,True,135,124
-ADAM: Autonomous Discovery and Annotation Model using LLMs for Context-Aware Annotations,Evaluation & benchmarking,Relevant,True,106,95
-ADAM: Autonomous Discovery and Annotation Model using LLMs for Context-Aware Annotations,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Adapting the AI Scientist for Enterprise: Solving Real Business Problems with Autonomous Text-To-SQL Research,Evaluation & benchmarking,Relevant,True,106,95
-Adapting the AI Scientist for Enterprise: Solving Real Business Problems with Autonomous Text-To-SQL Research,Tool-mediated experimentation,Relevant,True,86,79
-Adapting the AI Scientist for Enterprise: Solving Real Business Problems with Autonomous Text-To-SQL Research,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Adapting the AI Scientist for Enterprise: Solving Real Business Problems with Autonomous Text-To-SQL Research,Symbolic & formal discovery,Relevant,True,51,47
+A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives,Evaluation & benchmarking,Relevant,True,103,93
+A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives,Tool-mediated experimentation,Relevant,True,67,63
+A2SD: Accelerating Scientific Innovation Through Autonomous Discovery Systems,Tool-mediated experimentation,Relevant,True,67,63
+ADAM: Autonomous Discovery and Annotation Model using LLMs for Context-Aware Annotations,Evaluation & benchmarking,Relevant,True,103,93
+ADAM: Autonomous Discovery and Annotation Model using LLMs for Context-Aware Annotations,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Adapting the AI Scientist for Enterprise: Solving Real Business Problems with Autonomous Text-To-SQL Research,Evaluation & benchmarking,Relevant,True,103,93
+Adapting the AI Scientist for Enterprise: Solving Real Business Problems with Autonomous Text-To-SQL Research,Symbolic & formal discovery,Relevant,True,38,36
 Agentic Discovery: Closing the Loop With Cooperative Agents,Agentic & multi-agent architectures,Relevant,True,72,72
 AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning,Agentic & multi-agent architectures,Relevant,True,72,72
-AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning,Evaluation & benchmarking,Relevant,True,106,95
-AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning,Knowledge infrastructure & retrieval,Relevant,True,135,124
-AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning,Symbolic & formal discovery,Relevant,True,51,47
+AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning,Evaluation & benchmarking,Relevant,True,103,93
+AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning,Knowledge infrastructure & retrieval,Relevant,True,89,80
+AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning,Symbolic & formal discovery,Relevant,True,38,36
 "AISAC: An Integrated multi-agent System for Transparent, Retrieval-Grounded Scientific Assistance",Agentic & multi-agent architectures,Relevant,True,72,72
-"AISAC: An Integrated multi-agent System for Transparent, Retrieval-Grounded Scientific Assistance",Evaluation & benchmarking,Relevant,True,106,95
-"AISAC: An Integrated multi-agent System for Transparent, Retrieval-Grounded Scientific Assistance",Tool-mediated experimentation,Relevant,True,86,79
-"AISAC: An Integrated multi-agent System for Transparent, Retrieval-Grounded Scientific Assistance",Knowledge infrastructure & retrieval,Relevant,True,135,124
+"AISAC: An Integrated multi-agent System for Transparent, Retrieval-Grounded Scientific Assistance",Evaluation & benchmarking,Relevant,True,103,93
+"AISAC: An Integrated multi-agent System for Transparent, Retrieval-Grounded Scientific Assistance",Tool-mediated experimentation,Relevant,True,67,63
+"AISAC: An Integrated multi-agent System for Transparent, Retrieval-Grounded Scientific Assistance",Knowledge infrastructure & retrieval,Relevant,True,89,80
 aiXiv: A Next-Generation Open Access Ecosystem for Scientific Discovery Generated by AI Scientists,Agentic & multi-agent architectures,Relevant,True,72,72
-aiXiv: A Next-Generation Open Access Ecosystem for Scientific Discovery Generated by AI Scientists,Tool-mediated experimentation,Relevant,True,86,79
-aiXiv: A Next-Generation Open Access Ecosystem for Scientific Discovery Generated by AI Scientists,Knowledge infrastructure & retrieval,Relevant,True,135,124
-aiXiv: A Next-Generation Open Access Ecosystem for Scientific Discovery Generated by AI Scientists,Surveys & roadmaps,Relevant,True,79,68
+aiXiv: A Next-Generation Open Access Ecosystem for Scientific Discovery Generated by AI Scientists,Tool-mediated experimentation,Relevant,True,67,63
+aiXiv: A Next-Generation Open Access Ecosystem for Scientific Discovery Generated by AI Scientists,Surveys & roadmaps,Relevant,True,78,67
 aiXiv: A Next-Generation Open Access Ecosystem for Scientific Discovery Generated by AI Scientists,Hypothesis & idea generation,Relevant,True,29,29
 Aleks: AI powered Multi Agent System for Autonomous Scientific Discovery via Data-Driven Approaches in Plant Science,Agentic & multi-agent architectures,Relevant,True,72,72
-Aleks: AI powered Multi Agent System for Autonomous Scientific Discovery via Data-Driven Approaches in Plant Science,Evaluation & benchmarking,Relevant,True,106,95
-Aleks: AI powered Multi Agent System for Autonomous Scientific Discovery via Data-Driven Approaches in Plant Science,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Aleks: AI powered Multi Agent System for Autonomous Scientific Discovery via Data-Driven Approaches in Plant Science,Symbolic & formal discovery,Relevant,True,51,47
-AlphaEvolve: A coding agent for scientific and algorithmic discovery,Tool-mediated experimentation,Relevant,True,86,79
-AlphaEvolve: A coding agent for scientific and algorithmic discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-AlphaEvolve: A coding agent for scientific and algorithmic discovery,Surveys & roadmaps,Relevant,True,79,68
+Aleks: AI powered Multi Agent System for Autonomous Scientific Discovery via Data-Driven Approaches in Plant Science,Evaluation & benchmarking,Relevant,True,103,93
+Aleks: AI powered Multi Agent System for Autonomous Scientific Discovery via Data-Driven Approaches in Plant Science,Symbolic & formal discovery,Relevant,True,38,36
+AlphaEvolve: A coding agent for scientific and algorithmic discovery,Tool-mediated experimentation,Relevant,True,67,63
+AlphaEvolve: A coding agent for scientific and algorithmic discovery,Knowledge infrastructure & retrieval,Relevant,True,89,80
+AlphaEvolve: A coding agent for scientific and algorithmic discovery,Surveys & roadmaps,Relevant,True,78,67
 An Agentic Framework for Autonomous Materials Computation,Agentic & multi-agent architectures,Relevant,True,72,72
-An Agentic Framework for Autonomous Materials Computation,Evaluation & benchmarking,Relevant,True,106,95
-An Agentic Framework for Autonomous Materials Computation,Tool-mediated experimentation,Relevant,True,86,79
-An Agentic Framework for Autonomous Materials Computation,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Aria: An Agent For Retrieval and Iterative Auto-Formalization via Dependency Graph,Evaluation & benchmarking,Relevant,True,106,95
-Aria: An Agent For Retrieval and Iterative Auto-Formalization via Dependency Graph,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Aria: An Agent For Retrieval and Iterative Auto-Formalization via Dependency Graph,Symbolic & formal discovery,Relevant,True,51,47
-Artificial Intelligence for Perovskite Additive Engineering: From Molecular Screening to Autonomous Discovery,Evaluation & benchmarking,Relevant,True,106,95
-Artificial Intelligence for Perovskite Additive Engineering: From Molecular Screening to Autonomous Discovery,Symbolic & formal discovery,Relevant,True,51,47
-Aster: Autonomous Scientific Discovery over 20x Faster Than Existing Methods,Evaluation & benchmarking,Relevant,True,106,95
-Aster: Autonomous Scientific Discovery over 20x Faster Than Existing Methods,Tool-mediated experimentation,Relevant,True,86,79
-Aster: Autonomous Scientific Discovery over 20x Faster Than Existing Methods,Surveys & roadmaps,Relevant,True,79,68
+An Agentic Framework for Autonomous Materials Computation,Evaluation & benchmarking,Relevant,True,103,93
+An Agentic Framework for Autonomous Materials Computation,Tool-mediated experimentation,Relevant,True,67,63
+An Agentic Framework for Autonomous Materials Computation,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Aria: An Agent For Retrieval and Iterative Auto-Formalization via Dependency Graph,Evaluation & benchmarking,Relevant,True,103,93
+Aria: An Agent For Retrieval and Iterative Auto-Formalization via Dependency Graph,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Aria: An Agent For Retrieval and Iterative Auto-Formalization via Dependency Graph,Symbolic & formal discovery,Relevant,True,38,36
+Artificial Intelligence for Perovskite Additive Engineering: From Molecular Screening to Autonomous Discovery,Evaluation & benchmarking,Relevant,True,103,93
+Artificial Intelligence for Perovskite Additive Engineering: From Molecular Screening to Autonomous Discovery,Symbolic & formal discovery,Relevant,True,38,36
+Aster: Autonomous Scientific Discovery over 20x Faster Than Existing Methods,Evaluation & benchmarking,Relevant,True,103,93
+Aster: Autonomous Scientific Discovery over 20x Faster Than Existing Methods,Tool-mediated experimentation,Relevant,True,67,63
+Aster: Autonomous Scientific Discovery over 20x Faster Than Existing Methods,Surveys & roadmaps,Relevant,True,78,67
 Augmenting Large Language Models for Automated Discovery of f-Element Extractants,Agentic & multi-agent architectures,Relevant,True,72,72
-Augmenting Large Language Models for Automated Discovery of f-Element Extractants,Evaluation & benchmarking,Relevant,True,106,95
-Augmenting Large Language Models for Automated Discovery of f-Element Extractants,Tool-mediated experimentation,Relevant,True,86,79
-Augmenting Large Language Models for Automated Discovery of f-Element Extractants,Knowledge infrastructure & retrieval,Relevant,True,135,124
-AutoDiscovery: Open-ended Scientific Discovery via Bayesian Surprise,Evaluation & benchmarking,Relevant,True,106,95
-AutoDiscovery: Open-ended Scientific Discovery via Bayesian Surprise,Knowledge infrastructure & retrieval,Relevant,True,135,124
+Augmenting Large Language Models for Automated Discovery of f-Element Extractants,Evaluation & benchmarking,Relevant,True,103,93
+AutoDiscovery: Open-ended Scientific Discovery via Bayesian Surprise,Evaluation & benchmarking,Relevant,True,103,93
+AutoDiscovery: Open-ended Scientific Discovery via Bayesian Surprise,Knowledge infrastructure & retrieval,Relevant,True,89,80
 AutoDiscovery: Open-ended Scientific Discovery via Bayesian Surprise,Hypothesis & idea generation,Relevant,True,29,29
-Automated discovery of candidate simulation models for steering behavior simulation,Evaluation & benchmarking,Relevant,True,106,95
-Automated discovery of candidate simulation models for steering behavior simulation,Knowledge infrastructure & retrieval,Relevant,True,135,124
+Automated discovery of candidate simulation models for steering behavior simulation,Evaluation & benchmarking,Relevant,True,103,93
+Automated discovery of candidate simulation models for steering behavior simulation,Knowledge infrastructure & retrieval,Relevant,True,89,80
 Automated Discovery of Efficient Behavior Strategies for Distributed Shape Formation of Swarm Robots by Genetic Programming,Agentic & multi-agent architectures,Relevant,True,72,72
-Automated Discovery of Efficient Behavior Strategies for Distributed Shape Formation of Swarm Robots by Genetic Programming,Tool-mediated experimentation,Relevant,True,86,79
-Automated Discovery of Efficient Behavior Strategies for Distributed Shape Formation of Swarm Robots by Genetic Programming,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Automated Discovery of Efficient Behavior Strategies for Distributed Shape Formation of Swarm Robots by Genetic Programming,Surveys & roadmaps,Relevant,True,79,68
-Automated Scientific Discovery: From Equation Discovery to Autonomous Discovery Systems,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Automated Scientific Discovery: From Equation Discovery to Autonomous Discovery Systems,Surveys & roadmaps,Relevant,True,79,68
-Automated Scientific Discovery: From Equation Discovery to Autonomous Discovery Systems,Symbolic & formal discovery,Relevant,True,51,47
-Automating psychological hypothesis generation with AI: when large language models meet causal graph,Knowledge infrastructure & retrieval,Relevant,True,135,124
+Automated Discovery of Efficient Behavior Strategies for Distributed Shape Formation of Swarm Robots by Genetic Programming,Tool-mediated experimentation,Relevant,True,67,63
+Automated Discovery of Efficient Behavior Strategies for Distributed Shape Formation of Swarm Robots by Genetic Programming,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Automated Discovery of Efficient Behavior Strategies for Distributed Shape Formation of Swarm Robots by Genetic Programming,Surveys & roadmaps,Relevant,True,78,67
+Automated Scientific Discovery: From Equation Discovery to Autonomous Discovery Systems,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Automated Scientific Discovery: From Equation Discovery to Autonomous Discovery Systems,Surveys & roadmaps,Relevant,True,78,67
+Automated Scientific Discovery: From Equation Discovery to Autonomous Discovery Systems,Symbolic & formal discovery,Relevant,True,38,36
+Automating psychological hypothesis generation with AI: when large language models meet causal graph,Knowledge infrastructure & retrieval,Relevant,True,89,80
 Automating psychological hypothesis generation with AI: when large language models meet causal graph,Hypothesis & idea generation,Relevant,True,29,29
-Automating psychological hypothesis generation with AI: when large language models meet causal graph,Symbolic & formal discovery,Relevant,True,51,47
 Automating quantum feature map design via large language models,Agentic & multi-agent architectures,Relevant,True,72,72
-Automating quantum feature map design via large language models,Evaluation & benchmarking,Relevant,True,106,95
-Automating quantum feature map design via large language models,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Automating quantum feature map design via large language models,Surveys & roadmaps,Relevant,True,79,68
-Autonomous Discovery and Learning of Interdependent Goals in Non-Stationary Scenarios,Tool-mediated experimentation,Relevant,True,86,79
-Autonomous Discovery and Learning of Interdependent Goals in Non-Stationary Scenarios,Surveys & roadmaps,Relevant,True,79,68
-Autonomous Discovery of Robot Structure and Motion Control Through Large Vision Models,Tool-mediated experimentation,Relevant,True,86,79
-Autonomous discovery of the Ising model’s critical parameters with reinforcement learning,Knowledge infrastructure & retrieval,Relevant,True,135,124
-AutoQual: An LLM Agent for Automated Discovery of Interpretable Features for Review Quality Assessment,Evaluation & benchmarking,Relevant,True,106,95
-AutoQual: An LLM Agent for Automated Discovery of Interpretable Features for Review Quality Assessment,Tool-mediated experimentation,Relevant,True,86,79
-AutoQual: An LLM Agent for Automated Discovery of Interpretable Features for Review Quality Assessment,Knowledge infrastructure & retrieval,Relevant,True,135,124
-AutoQual: An LLM Agent for Automated Discovery of Interpretable Features for Review Quality Assessment,Surveys & roadmaps,Relevant,True,79,68
+Automating quantum feature map design via large language models,Evaluation & benchmarking,Relevant,True,103,93
+Automating quantum feature map design via large language models,Surveys & roadmaps,Relevant,True,78,67
+Autonomous Discovery and Learning of Interdependent Goals in Non-Stationary Scenarios,Tool-mediated experimentation,Relevant,True,67,63
+Autonomous Discovery and Learning of Interdependent Goals in Non-Stationary Scenarios,Surveys & roadmaps,Relevant,True,78,67
+Autonomous Discovery of Robot Structure and Motion Control Through Large Vision Models,Tool-mediated experimentation,Relevant,True,67,63
+Autonomous discovery of the Ising model’s critical parameters with reinforcement learning,Knowledge infrastructure & retrieval,Relevant,True,89,80
+AutoQual: An LLM Agent for Automated Discovery of Interpretable Features for Review Quality Assessment,Evaluation & benchmarking,Relevant,True,103,93
+AutoQual: An LLM Agent for Automated Discovery of Interpretable Features for Review Quality Assessment,Tool-mediated experimentation,Relevant,True,67,63
+AutoQual: An LLM Agent for Automated Discovery of Interpretable Features for Review Quality Assessment,Surveys & roadmaps,Relevant,True,78,67
 Bayes-Entropy Collaborative Driven Agents for Research Hypotheses Generation and Optimization,Agentic & multi-agent architectures,Relevant,True,72,72
-Bayes-Entropy Collaborative Driven Agents for Research Hypotheses Generation and Optimization,Evaluation & benchmarking,Relevant,True,106,95
-Bayes-Entropy Collaborative Driven Agents for Research Hypotheses Generation and Optimization,Knowledge infrastructure & retrieval,Relevant,True,135,124
+Bayes-Entropy Collaborative Driven Agents for Research Hypotheses Generation and Optimization,Evaluation & benchmarking,Relevant,True,103,93
+Bayes-Entropy Collaborative Driven Agents for Research Hypotheses Generation and Optimization,Knowledge infrastructure & retrieval,Relevant,True,89,80
 Bayes-Entropy Collaborative Driven Agents for Research Hypotheses Generation and Optimization,Hypothesis & idea generation,Relevant,True,29,29
-Bayes-Entropy Collaborative Driven Agents for Research Hypotheses Generation and Optimization,Symbolic & formal discovery,Relevant,True,51,47
-Benchmarking Autonomy in Scientific Experiments: A Hierarchical Taxonomy for Autonomous Large-Scale Facilities,Evaluation & benchmarking,Relevant,True,106,95
-Benchmarking Autonomy in Scientific Experiments: A Hierarchical Taxonomy for Autonomous Large-Scale Facilities,Surveys & roadmaps,Relevant,True,79,68
-CACTUS: Chemistry Agent Connecting Tool Usage to Science,Evaluation & benchmarking,Relevant,True,106,95
-CACTUS: Chemistry Agent Connecting Tool Usage to Science,Tool-mediated experimentation,Relevant,True,86,79
-CACTUS: Chemistry Agent Connecting Tool Usage to Science,Knowledge infrastructure & retrieval,Relevant,True,135,124
+Bayes-Entropy Collaborative Driven Agents for Research Hypotheses Generation and Optimization,Symbolic & formal discovery,Relevant,True,38,36
+Benchmarking Autonomy in Scientific Experiments: A Hierarchical Taxonomy for Autonomous Large-Scale Facilities,Evaluation & benchmarking,Relevant,True,103,93
+Benchmarking Autonomy in Scientific Experiments: A Hierarchical Taxonomy for Autonomous Large-Scale Facilities,Surveys & roadmaps,Relevant,True,78,67
+CACTUS: Chemistry Agent Connecting Tool Usage to Science,Evaluation & benchmarking,Relevant,True,103,93
+CACTUS: Chemistry Agent Connecting Tool Usage to Science,Tool-mediated experimentation,Relevant,True,67,63
+CACTUS: Chemistry Agent Connecting Tool Usage to Science,Knowledge infrastructure & retrieval,Relevant,True,89,80
 Co-BioBench and SDTL: Advancing Human-AI Collaboration in Open-Ended Scientific Discovery,Agentic & multi-agent architectures,Relevant,True,72,72
-Co-BioBench and SDTL: Advancing Human-AI Collaboration in Open-Ended Scientific Discovery,Evaluation & benchmarking,Relevant,True,106,95
-Co-BioBench and SDTL: Advancing Human-AI Collaboration in Open-Ended Scientific Discovery,Tool-mediated experimentation,Relevant,True,86,79
-Co-BioBench and SDTL: Advancing Human-AI Collaboration in Open-Ended Scientific Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Co-BioBench and SDTL: Advancing Human-AI Collaboration in Open-Ended Scientific Discovery,Surveys & roadmaps,Relevant,True,79,68
+Co-BioBench and SDTL: Advancing Human-AI Collaboration in Open-Ended Scientific Discovery,Evaluation & benchmarking,Relevant,True,103,93
+Co-BioBench and SDTL: Advancing Human-AI Collaboration in Open-Ended Scientific Discovery,Tool-mediated experimentation,Relevant,True,67,63
+Co-BioBench and SDTL: Advancing Human-AI Collaboration in Open-Ended Scientific Discovery,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Co-BioBench and SDTL: Advancing Human-AI Collaboration in Open-Ended Scientific Discovery,Surveys & roadmaps,Relevant,True,78,67
 Co-BioBench and SDTL: Advancing Human-AI Collaboration in Open-Ended Scientific Discovery,Hypothesis & idea generation,Relevant,True,29,29
-CodeScientist: End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation,Evaluation & benchmarking,Relevant,True,106,95
-CodeScientist: End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation,Tool-mediated experimentation,Relevant,True,86,79
-CodeScientist: End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation,Knowledge infrastructure & retrieval,Relevant,True,135,124
-CodeScientist: End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation,Surveys & roadmaps,Relevant,True,79,68
+CodeScientist: End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation,Evaluation & benchmarking,Relevant,True,103,93
+CodeScientist: End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation,Tool-mediated experimentation,Relevant,True,67,63
+CodeScientist: End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation,Knowledge infrastructure & retrieval,Relevant,True,89,80
+CodeScientist: End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation,Surveys & roadmaps,Relevant,True,78,67
 Cyber Academia-Chemical Engineering (CA-ChemE): A Living Digital Town for Self-Directed Research Evolution and Emergent Scientific Discovery,Agentic & multi-agent architectures,Relevant,True,72,72
-Cyber Academia-Chemical Engineering (CA-ChemE): A Living Digital Town for Self-Directed Research Evolution and Emergent Scientific Discovery,Evaluation & benchmarking,Relevant,True,106,95
-Cyber Academia-Chemical Engineering (CA-ChemE): A Living Digital Town for Self-Directed Research Evolution and Emergent Scientific Discovery,Tool-mediated experimentation,Relevant,True,86,79
-Cyber Academia-Chemical Engineering (CA-ChemE): A Living Digital Town for Self-Directed Research Evolution and Emergent Scientific Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
+Cyber Academia-Chemical Engineering (CA-ChemE): A Living Digital Town for Self-Directed Research Evolution and Emergent Scientific Discovery,Evaluation & benchmarking,Relevant,True,103,93
 DeepInflation: an AI agent for research and model discovery of inflation,Agentic & multi-agent architectures,Relevant,True,72,72
-DeepInflation: an AI agent for research and model discovery of inflation,Knowledge infrastructure & retrieval,Relevant,True,135,124
-DeepInflation: an AI agent for research and model discovery of inflation,Surveys & roadmaps,Relevant,True,79,68
-DeepInflation: an AI agent for research and model discovery of inflation,Symbolic & formal discovery,Relevant,True,51,47
+DeepInflation: an AI agent for research and model discovery of inflation,Knowledge infrastructure & retrieval,Relevant,True,89,80
+DeepInflation: an AI agent for research and model discovery of inflation,Surveys & roadmaps,Relevant,True,78,67
+DeepInflation: an AI agent for research and model discovery of inflation,Symbolic & formal discovery,Relevant,True,38,36
 "Democratizing Drug Discovery with an Orchestrated, Knowledge-Driven Multi-Agent Team for User-Guided Therapeutic Design",Agentic & multi-agent architectures,Relevant,True,72,72
-"Democratizing Drug Discovery with an Orchestrated, Knowledge-Driven Multi-Agent Team for User-Guided Therapeutic Design",Evaluation & benchmarking,Relevant,True,106,95
-"Democratizing Drug Discovery with an Orchestrated, Knowledge-Driven Multi-Agent Team for User-Guided Therapeutic Design",Tool-mediated experimentation,Relevant,True,86,79
-"Democratizing Drug Discovery with an Orchestrated, Knowledge-Driven Multi-Agent Team for User-Guided Therapeutic Design",Knowledge infrastructure & retrieval,Relevant,True,135,124
-"Democratizing Drug Discovery with an Orchestrated, Knowledge-Driven Multi-Agent Team for User-Guided Therapeutic Design",Symbolic & formal discovery,Relevant,True,51,47
-Digital materials ecosystem: from databases to AI agents for autonomous discovery,Evaluation & benchmarking,Relevant,True,106,95
-Digital materials ecosystem: from databases to AI agents for autonomous discovery,Tool-mediated experimentation,Relevant,True,86,79
-Digital materials ecosystem: from databases to AI agents for autonomous discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Digital materials ecosystem: from databases to AI agents for autonomous discovery,Symbolic & formal discovery,Relevant,True,51,47
-DiscoveryWorld: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents,Evaluation & benchmarking,Relevant,True,106,95
-DiscoveryWorld: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents,Tool-mediated experimentation,Relevant,True,86,79
-DiscoveryWorld: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents,Knowledge infrastructure & retrieval,Relevant,True,135,124
+"Democratizing Drug Discovery with an Orchestrated, Knowledge-Driven Multi-Agent Team for User-Guided Therapeutic Design",Evaluation & benchmarking,Relevant,True,103,93
+"Democratizing Drug Discovery with an Orchestrated, Knowledge-Driven Multi-Agent Team for User-Guided Therapeutic Design",Tool-mediated experimentation,Relevant,True,67,63
+"Democratizing Drug Discovery with an Orchestrated, Knowledge-Driven Multi-Agent Team for User-Guided Therapeutic Design",Knowledge infrastructure & retrieval,Relevant,True,89,80
+Digital materials ecosystem: from databases to AI agents for autonomous discovery,Evaluation & benchmarking,Relevant,True,103,93
+Digital materials ecosystem: from databases to AI agents for autonomous discovery,Tool-mediated experimentation,Relevant,True,67,63
+Digital materials ecosystem: from databases to AI agents for autonomous discovery,Knowledge infrastructure & retrieval,Relevant,True,89,80
+DiscoveryWorld: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents,Evaluation & benchmarking,Relevant,True,103,93
+DiscoveryWorld: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents,Tool-mediated experimentation,Relevant,True,67,63
 Dynamic Knowledge Exchange and Dual-diversity Review: Concisely Unleashing the Potential of a Multi-Agent Research Team,Agentic & multi-agent architectures,Relevant,True,72,72
-Dynamic Knowledge Exchange and Dual-diversity Review: Concisely Unleashing the Potential of a Multi-Agent Research Team,Evaluation & benchmarking,Relevant,True,106,95
-Dynamic Knowledge Exchange and Dual-diversity Review: Concisely Unleashing the Potential of a Multi-Agent Research Team,Tool-mediated experimentation,Relevant,True,86,79
-Dynamic Knowledge Exchange and Dual-diversity Review: Concisely Unleashing the Potential of a Multi-Agent Research Team,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Dynamic Knowledge Exchange and Dual-diversity Review: Concisely Unleashing the Potential of a Multi-Agent Research Team,Surveys & roadmaps,Relevant,True,79,68
+Dynamic Knowledge Exchange and Dual-diversity Review: Concisely Unleashing the Potential of a Multi-Agent Research Team,Evaluation & benchmarking,Relevant,True,103,93
+Dynamic Knowledge Exchange and Dual-diversity Review: Concisely Unleashing the Potential of a Multi-Agent Research Team,Surveys & roadmaps,Relevant,True,78,67
 Embodied Science: Closing the Discovery Loop with Agentic Embodied AI,Agentic & multi-agent architectures,Relevant,True,72,72
-Embodied Science: Closing the Discovery Loop with Agentic Embodied AI,Evaluation & benchmarking,Relevant,True,106,95
-Embodied Science: Closing the Discovery Loop with Agentic Embodied AI,Tool-mediated experimentation,Relevant,True,86,79
-Embodied Science: Closing the Discovery Loop with Agentic Embodied AI,Surveys & roadmaps,Relevant,True,79,68
+Embodied Science: Closing the Discovery Loop with Agentic Embodied AI,Evaluation & benchmarking,Relevant,True,103,93
+Embodied Science: Closing the Discovery Loop with Agentic Embodied AI,Tool-mediated experimentation,Relevant,True,67,63
+Embodied Science: Closing the Discovery Loop with Agentic Embodied AI,Surveys & roadmaps,Relevant,True,78,67
 Enhancing Agentic Autonomous Scientific Discovery with Vision-Language Model Capabilities,Agentic & multi-agent architectures,Relevant,True,72,72
-Enhancing Agentic Autonomous Scientific Discovery with Vision-Language Model Capabilities,Evaluation & benchmarking,Relevant,True,106,95
+Enhancing Agentic Autonomous Scientific Discovery with Vision-Language Model Capabilities,Evaluation & benchmarking,Relevant,True,103,93
 Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics,Agentic & multi-agent architectures,Relevant,True,72,72
-Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics,Evaluation & benchmarking,Relevant,True,106,95
-Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics,Knowledge infrastructure & retrieval,Relevant,True,135,124
+Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics,Evaluation & benchmarking,Relevant,True,103,93
+Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics,Knowledge infrastructure & retrieval,Relevant,True,89,80
 EWE: An Agentic Framework for Extreme Weather Analysis,Agentic & multi-agent architectures,Relevant,True,72,72
-EWE: An Agentic Framework for Extreme Weather Analysis,Evaluation & benchmarking,Relevant,True,106,95
-EWE: An Agentic Framework for Extreme Weather Analysis,Tool-mediated experimentation,Relevant,True,86,79
-EWE: An Agentic Framework for Extreme Weather Analysis,Symbolic & formal discovery,Relevant,True,51,47
-From AI Assistant to AI Scientist: Autonomous Discovery of LLM-RL Algorithms with LLM Agents,Evaluation & benchmarking,Relevant,True,106,95
-From AI Assistant to AI Scientist: Autonomous Discovery of LLM-RL Algorithms with LLM Agents,Knowledge infrastructure & retrieval,Relevant,True,135,124
+EWE: An Agentic Framework for Extreme Weather Analysis,Evaluation & benchmarking,Relevant,True,103,93
+EWE: An Agentic Framework for Extreme Weather Analysis,Tool-mediated experimentation,Relevant,True,67,63
+From AI Assistant to AI Scientist: Autonomous Discovery of LLM-RL Algorithms with LLM Agents,Evaluation & benchmarking,Relevant,True,103,93
+From AI Assistant to AI Scientist: Autonomous Discovery of LLM-RL Algorithms with LLM Agents,Knowledge infrastructure & retrieval,Relevant,True,89,80
 From AI Assistant to AI Scientist: Autonomous Discovery of LLM-RL Algorithms with LLM Agents,Hypothesis & idea generation,Relevant,True,29,29
-From AI Assistant to AI Scientist: Autonomous Discovery of LLM-RL Algorithms with LLM Agents,Symbolic & formal discovery,Relevant,True,51,47
+From AI Assistant to AI Scientist: Autonomous Discovery of LLM-RL Algorithms with LLM Agents,Symbolic & formal discovery,Relevant,True,38,36
 From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery,Agentic & multi-agent architectures,Relevant,True,72,72
-From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery,Tool-mediated experimentation,Relevant,True,86,79
-From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery,Surveys & roadmaps,Relevant,True,79,68
+From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery,Tool-mediated experimentation,Relevant,True,67,63
+From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery,Knowledge infrastructure & retrieval,Relevant,True,89,80
+From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery,Surveys & roadmaps,Relevant,True,78,67
 From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery,Hypothesis & idea generation,Relevant,True,29,29
-Generating Literature-Driven Scientific Theories at Scale,Evaluation & benchmarking,Relevant,True,106,95
-Generating Literature-Driven Scientific Theories at Scale,Knowledge infrastructure & retrieval,Relevant,True,135,124
+Generating Literature-Driven Scientific Theories at Scale,Knowledge infrastructure & retrieval,Relevant,True,89,80
 Generating Literature-Driven Scientific Theories at Scale,Hypothesis & idea generation,Relevant,True,29,29
-Generating Literature-Driven Scientific Theories at Scale,Symbolic & formal discovery,Relevant,True,51,47
+Generating Literature-Driven Scientific Theories at Scale,Symbolic & formal discovery,Relevant,True,38,36
 HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery,Agentic & multi-agent architectures,Relevant,True,72,72
-HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery,Evaluation & benchmarking,Relevant,True,106,95
-HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery,Tool-mediated experimentation,Relevant,True,86,79
-HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery,Surveys & roadmaps,Relevant,True,79,68
+HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery,Evaluation & benchmarking,Relevant,True,103,93
+HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery,Tool-mediated experimentation,Relevant,True,67,63
+HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery,Surveys & roadmaps,Relevant,True,78,67
 HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery,Hypothesis & idea generation,Relevant,True,29,29
-How Far Are AI Scientists from Changing the World?,Tool-mediated experimentation,Relevant,True,86,79
-How Far Are AI Scientists from Changing the World?,Knowledge infrastructure & retrieval,Relevant,True,135,124
-How Far Are AI Scientists from Changing the World?,Surveys & roadmaps,Relevant,True,79,68
+How Far Are AI Scientists from Changing the World?,Surveys & roadmaps,Relevant,True,78,67
 INDIBATOR: Diverse and Fact-Grounded Individuality for Multi-Agent Debate in Molecular Discovery,Agentic & multi-agent architectures,Relevant,True,72,72
-INDIBATOR: Diverse and Fact-Grounded Individuality for Multi-Agent Debate in Molecular Discovery,Evaluation & benchmarking,Relevant,True,106,95
-INDIBATOR: Diverse and Fact-Grounded Individuality for Multi-Agent Debate in Molecular Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-INDIBATOR: Diverse and Fact-Grounded Individuality for Multi-Agent Debate in Molecular Discovery,Surveys & roadmaps,Relevant,True,79,68
+INDIBATOR: Diverse and Fact-Grounded Individuality for Multi-Agent Debate in Molecular Discovery,Evaluation & benchmarking,Relevant,True,103,93
+INDIBATOR: Diverse and Fact-Grounded Individuality for Multi-Agent Debate in Molecular Discovery,Knowledge infrastructure & retrieval,Relevant,True,89,80
+INDIBATOR: Diverse and Fact-Grounded Individuality for Multi-Agent Debate in Molecular Discovery,Surveys & roadmaps,Relevant,True,78,67
 INDIBATOR: Diverse and Fact-Grounded Individuality for Multi-Agent Debate in Molecular Discovery,Hypothesis & idea generation,Relevant,True,29,29
-Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification,Evaluation & benchmarking,Relevant,True,106,95
-Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification,Surveys & roadmaps,Relevant,True,79,68
-Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification,Symbolic & formal discovery,Relevant,True,51,47
+Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification,Evaluation & benchmarking,Relevant,True,103,93
+Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification,Surveys & roadmaps,Relevant,True,78,67
+Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification,Symbolic & formal discovery,Relevant,True,38,36
 InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery,Agentic & multi-agent architectures,Relevant,True,72,72
-InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery,Evaluation & benchmarking,Relevant,True,106,95
-InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery,Symbolic & formal discovery,Relevant,True,51,47
-Iterated Agent for Symbolic Regression,Evaluation & benchmarking,Relevant,True,106,95
-Iterated Agent for Symbolic Regression,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Iterated Agent for Symbolic Regression,Symbolic & formal discovery,Relevant,True,51,47
-Kosmos: An AI Scientist for Autonomous Discovery,Evaluation & benchmarking,Relevant,True,106,95
-Kosmos: An AI Scientist for Autonomous Discovery,Tool-mediated experimentation,Relevant,True,86,79
-Kosmos: An AI Scientist for Autonomous Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
+InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery,Evaluation & benchmarking,Relevant,True,103,93
+InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery,Symbolic & formal discovery,Relevant,True,38,36
+Iterated Agent for Symbolic Regression,Evaluation & benchmarking,Relevant,True,103,93
+Iterated Agent for Symbolic Regression,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Iterated Agent for Symbolic Regression,Symbolic & formal discovery,Relevant,True,38,36
+Kosmos: An AI Scientist for Autonomous Discovery,Evaluation & benchmarking,Relevant,True,103,93
+Kosmos: An AI Scientist for Autonomous Discovery,Tool-mediated experimentation,Relevant,True,67,63
+Kosmos: An AI Scientist for Autonomous Discovery,Knowledge infrastructure & retrieval,Relevant,True,89,80
 Kosmos: An AI Scientist for Autonomous Discovery,Hypothesis & idea generation,Relevant,True,29,29
 Language Modeling by Language Models,Agentic & multi-agent architectures,Relevant,True,72,72
-Language Modeling by Language Models,Evaluation & benchmarking,Relevant,True,106,95
-Language Modeling by Language Models,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Language Modeling by Language Models,Surveys & roadmaps,Relevant,True,79,68
+Language Modeling by Language Models,Evaluation & benchmarking,Relevant,True,103,93
+Language Modeling by Language Models,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Language Modeling by Language Models,Surveys & roadmaps,Relevant,True,78,67
 Language Modeling by Language Models,Hypothesis & idea generation,Relevant,True,29,29
-Language Modeling by Language Models,Symbolic & formal discovery,Relevant,True,51,47
+Language Modeling by Language Models,Symbolic & formal discovery,Relevant,True,38,36
 Large language models for molecular design: bridging the gap between chemical syntax and biological semantics,Agentic & multi-agent architectures,Relevant,True,72,72
-Large language models for molecular design: bridging the gap between chemical syntax and biological semantics,Evaluation & benchmarking,Relevant,True,106,95
-Large language models for molecular design: bridging the gap between chemical syntax and biological semantics,Surveys & roadmaps,Relevant,True,79,68
-Large language models for molecular design: bridging the gap between chemical syntax and biological semantics,Symbolic & formal discovery,Relevant,True,51,47
-LLM-Feynman: Leveraging Large Language Models for Universal Scientific Formula and Theory Discovery,Tool-mediated experimentation,Relevant,True,86,79
-LLM-Feynman: Leveraging Large Language Models for Universal Scientific Formula and Theory Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-LLM-Feynman: Leveraging Large Language Models for Universal Scientific Formula and Theory Discovery,Symbolic & formal discovery,Relevant,True,51,47
-LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm,Evaluation & benchmarking,Relevant,True,106,95
-LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm,Knowledge infrastructure & retrieval,Relevant,True,135,124
-LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm,Surveys & roadmaps,Relevant,True,79,68
+Large language models for molecular design: bridging the gap between chemical syntax and biological semantics,Evaluation & benchmarking,Relevant,True,103,93
+Large language models for molecular design: bridging the gap between chemical syntax and biological semantics,Surveys & roadmaps,Relevant,True,78,67
+Large language models for molecular design: bridging the gap between chemical syntax and biological semantics,Symbolic & formal discovery,Relevant,True,38,36
+LLM-Feynman: Leveraging Large Language Models for Universal Scientific Formula and Theory Discovery,Knowledge infrastructure & retrieval,Relevant,True,89,80
+LLM-Feynman: Leveraging Large Language Models for Universal Scientific Formula and Theory Discovery,Symbolic & formal discovery,Relevant,True,38,36
+LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm,Evaluation & benchmarking,Relevant,True,103,93
+LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm,Knowledge infrastructure & retrieval,Relevant,True,89,80
+LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm,Surveys & roadmaps,Relevant,True,78,67
 Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve ,Agentic & multi-agent architectures,Relevant,True,72,72
-Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve ,Evaluation & benchmarking,Relevant,True,106,95
-Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve ,Tool-mediated experimentation,Relevant,True,86,79
-Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve ,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve ,Symbolic & formal discovery,Relevant,True,51,47
+Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve ,Evaluation & benchmarking,Relevant,True,103,93
+Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve ,Tool-mediated experimentation,Relevant,True,67,63
+Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve ,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve ,Symbolic & formal discovery,Relevant,True,38,36
 Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System,Agentic & multi-agent architectures,Relevant,True,72,72
-Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System,Evaluation & benchmarking,Relevant,True,106,95
-Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System,Tool-mediated experimentation,Relevant,True,86,79
-Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System,Surveys & roadmaps,Relevant,True,79,68
+Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System,Evaluation & benchmarking,Relevant,True,103,93
+Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System,Tool-mediated experimentation,Relevant,True,67,63
+Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System,Surveys & roadmaps,Relevant,True,78,67
 Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System,Hypothesis & idea generation,Relevant,True,29,29
-Materials Informatics: Emergence to Autonomous Discovery in the Age of AI,Evaluation & benchmarking,Relevant,True,106,95
-Materials Informatics: Emergence to Autonomous Discovery in the Age of AI,Tool-mediated experimentation,Relevant,True,86,79
-Materials Informatics: Emergence to Autonomous Discovery in the Age of AI,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Materials Informatics: Emergence to Autonomous Discovery in the Age of AI,Surveys & roadmaps,Relevant,True,79,68
+Materials Informatics: Emergence to Autonomous Discovery in the Age of AI,Evaluation & benchmarking,Relevant,True,103,93
+Materials Informatics: Emergence to Autonomous Discovery in the Age of AI,Tool-mediated experimentation,Relevant,True,67,63
+Materials Informatics: Emergence to Autonomous Discovery in the Age of AI,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Materials Informatics: Emergence to Autonomous Discovery in the Age of AI,Surveys & roadmaps,Relevant,True,78,67
 Open Source Planning &amp; Control System with Language Agents for Autonomous Scientific Discovery,Agentic & multi-agent architectures,Relevant,True,72,72
-Open Source Planning &amp; Control System with Language Agents for Autonomous Scientific Discovery,Evaluation & benchmarking,Relevant,True,106,95
-Open Source Planning &amp; Control System with Language Agents for Autonomous Scientific Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Open Source Planning &amp; Control System with Language Agents for Autonomous Scientific Discovery,Surveys & roadmaps,Relevant,True,79,68
-Open Source Planning &amp; Control System with Language Agents for Autonomous Scientific Discovery,Symbolic & formal discovery,Relevant,True,51,47
+Open Source Planning &amp; Control System with Language Agents for Autonomous Scientific Discovery,Evaluation & benchmarking,Relevant,True,103,93
+Open Source Planning &amp; Control System with Language Agents for Autonomous Scientific Discovery,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Open Source Planning &amp; Control System with Language Agents for Autonomous Scientific Discovery,Surveys & roadmaps,Relevant,True,78,67
 OR-Agent: Bridging Evolutionary Search and Structured Research for Automated Algorithm Discovery,Agentic & multi-agent architectures,Relevant,True,72,72
-OR-Agent: Bridging Evolutionary Search and Structured Research for Automated Algorithm Discovery,Evaluation & benchmarking,Relevant,True,106,95
-OR-Agent: Bridging Evolutionary Search and Structured Research for Automated Algorithm Discovery,Tool-mediated experimentation,Relevant,True,86,79
-OR-Agent: Bridging Evolutionary Search and Structured Research for Automated Algorithm Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
+OR-Agent: Bridging Evolutionary Search and Structured Research for Automated Algorithm Discovery,Evaluation & benchmarking,Relevant,True,103,93
+OR-Agent: Bridging Evolutionary Search and Structured Research for Automated Algorithm Discovery,Knowledge infrastructure & retrieval,Relevant,True,89,80
 OR-Agent: Bridging Evolutionary Search and Structured Research for Automated Algorithm Discovery,Hypothesis & idea generation,Relevant,True,29,29
 "Physics-aware emergent cognition for discovery, materials innovation, and design through agentic modeling",Agentic & multi-agent architectures,Relevant,True,72,72
-"Physics-aware emergent cognition for discovery, materials innovation, and design through agentic modeling",Knowledge infrastructure & retrieval,Relevant,True,135,124
-"Physics-aware emergent cognition for discovery, materials innovation, and design through agentic modeling",Surveys & roadmaps,Relevant,True,79,68
-"Physics-aware emergent cognition for discovery, materials innovation, and design through agentic modeling",Symbolic & formal discovery,Relevant,True,51,47
-PhysMaster: Building an Autonomous AI Physicist for Theoretical and Computational Physics Research,Evaluation & benchmarking,Relevant,True,106,95
-PhysMaster: Building an Autonomous AI Physicist for Theoretical and Computational Physics Research,Knowledge infrastructure & retrieval,Relevant,True,135,124
+"Physics-aware emergent cognition for discovery, materials innovation, and design through agentic modeling",Knowledge infrastructure & retrieval,Relevant,True,89,80
+"Physics-aware emergent cognition for discovery, materials innovation, and design through agentic modeling",Surveys & roadmaps,Relevant,True,78,67
+"Physics-aware emergent cognition for discovery, materials innovation, and design through agentic modeling",Symbolic & formal discovery,Relevant,True,38,36
+PhysMaster: Building an Autonomous AI Physicist for Theoretical and Computational Physics Research,Evaluation & benchmarking,Relevant,True,103,93
+PhysMaster: Building an Autonomous AI Physicist for Theoretical and Computational Physics Research,Knowledge infrastructure & retrieval,Relevant,True,89,80
 PhysMaster: Building an Autonomous AI Physicist for Theoretical and Computational Physics Research,Hypothesis & idea generation,Relevant,True,29,29
-PhysMaster: Building an Autonomous AI Physicist for Theoretical and Computational Physics Research,Symbolic & formal discovery,Relevant,True,51,47
+PhysMaster: Building an Autonomous AI Physicist for Theoretical and Computational Physics Research,Symbolic & formal discovery,Relevant,True,38,36
 PiFlow: Principle-aware Scientific Discovery with Multi-Agent Collaboration,Agentic & multi-agent architectures,Relevant,True,72,72
-PiFlow: Principle-aware Scientific Discovery with Multi-Agent Collaboration,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Probabilistic phase labeling and lattice refinement for autonomous materials research,Evaluation & benchmarking,Relevant,True,106,95
-Probabilistic phase labeling and lattice refinement for autonomous materials research,Tool-mediated experimentation,Relevant,True,86,79
-Probabilistic phase labeling and lattice refinement for autonomous materials research,Knowledge infrastructure & retrieval,Relevant,True,135,124
-RePower: An LLM-driven autonomous platform for power system data-guided research,Evaluation & benchmarking,Relevant,True,106,95
-RePower: An LLM-driven autonomous platform for power system data-guided research,Knowledge infrastructure & retrieval,Relevant,True,135,124
-ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition,Evaluation & benchmarking,Relevant,True,106,95
-ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition,Knowledge infrastructure & retrieval,Relevant,True,135,124
-ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition,Surveys & roadmaps,Relevant,True,79,68
+Probabilistic phase labeling and lattice refinement for autonomous materials research,Evaluation & benchmarking,Relevant,True,103,93
+Probabilistic phase labeling and lattice refinement for autonomous materials research,Knowledge infrastructure & retrieval,Relevant,True,89,80
+RePower: An LLM-driven autonomous platform for power system data-guided research,Evaluation & benchmarking,Relevant,True,103,93
+ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition,Evaluation & benchmarking,Relevant,True,103,93
+ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition,Knowledge infrastructure & retrieval,Relevant,True,89,80
+ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition,Surveys & roadmaps,Relevant,True,78,67
 ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition,Hypothesis & idea generation,Relevant,True,29,29
 Robin: A multi-agent system for automating scientific discovery,Agentic & multi-agent architectures,Relevant,True,72,72
-Robin: A multi-agent system for automating scientific discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
+Robin: A multi-agent system for automating scientific discovery,Knowledge infrastructure & retrieval,Relevant,True,89,80
 Robin: A multi-agent system for automating scientific discovery,Hypothesis & idea generation,Relevant,True,29,29
 Scaling Generalist Data-Analytic Agents,Agentic & multi-agent architectures,Relevant,True,72,72
-Scaling Generalist Data-Analytic Agents,Evaluation & benchmarking,Relevant,True,106,95
-Scaling Generalist Data-Analytic Agents,Tool-mediated experimentation,Relevant,True,86,79
-Scaling Generalist Data-Analytic Agents,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Scaling Generalist Data-Analytic Agents,Surveys & roadmaps,Relevant,True,79,68
+Scaling Generalist Data-Analytic Agents,Evaluation & benchmarking,Relevant,True,103,93
+Scaling Generalist Data-Analytic Agents,Tool-mediated experimentation,Relevant,True,67,63
+Scaling Generalist Data-Analytic Agents,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Scaling Generalist Data-Analytic Agents,Surveys & roadmaps,Relevant,True,78,67
 Sci-VLA: Agentic VLA Inference Plugin for Long-Horizon Tasks in Scientific Experiments,Agentic & multi-agent architectures,Relevant,True,72,72
-Sci-VLA: Agentic VLA Inference Plugin for Long-Horizon Tasks in Scientific Experiments,Tool-mediated experimentation,Relevant,True,86,79
-Sci-VLA: Agentic VLA Inference Plugin for Long-Horizon Tasks in Scientific Experiments,Knowledge infrastructure & retrieval,Relevant,True,135,124
+Sci-VLA: Agentic VLA Inference Plugin for Long-Horizon Tasks in Scientific Experiments,Tool-mediated experimentation,Relevant,True,67,63
 SciAgents: Automating Scientific Discovery Through Bioinspired Multi‐Agent Intelligent Graph Reasoning,Agentic & multi-agent architectures,Relevant,True,72,72
-SciAgents: Automating Scientific Discovery Through Bioinspired Multi‐Agent Intelligent Graph Reasoning,Tool-mediated experimentation,Relevant,True,86,79
-SciAgents: Automating Scientific Discovery Through Bioinspired Multi‐Agent Intelligent Graph Reasoning,Knowledge infrastructure & retrieval,Relevant,True,135,124
-SciAgents: Automating Scientific Discovery Through Bioinspired Multi‐Agent Intelligent Graph Reasoning,Symbolic & formal discovery,Relevant,True,51,47
-SciDER: Scientific Data-centric End-to-end Researcher,Evaluation & benchmarking,Relevant,True,106,95
-SciDER: Scientific Data-centric End-to-end Researcher,Knowledge infrastructure & retrieval,Relevant,True,135,124
-SciDER: Scientific Data-centric End-to-end Researcher,Surveys & roadmaps,Relevant,True,79,68
-ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery,Evaluation & benchmarking,Relevant,True,106,95
-ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery,Tool-mediated experimentation,Relevant,True,86,79
-ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery,Surveys & roadmaps,Relevant,True,79,68
+SciAgents: Automating Scientific Discovery Through Bioinspired Multi‐Agent Intelligent Graph Reasoning,Tool-mediated experimentation,Relevant,True,67,63
+SciAgents: Automating Scientific Discovery Through Bioinspired Multi‐Agent Intelligent Graph Reasoning,Knowledge infrastructure & retrieval,Relevant,True,89,80
+SciDER: Scientific Data-centric End-to-end Researcher,Evaluation & benchmarking,Relevant,True,103,93
+SciDER: Scientific Data-centric End-to-end Researcher,Surveys & roadmaps,Relevant,True,78,67
+ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery,Evaluation & benchmarking,Relevant,True,103,93
+ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery,Tool-mediated experimentation,Relevant,True,67,63
+ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery,Surveys & roadmaps,Relevant,True,78,67
 Semantic Multi-agent Framework for Automated Cloud-Edge Pattern Discovery and Composition,Agentic & multi-agent architectures,Relevant,True,72,72
 Sparks: Multi-Agent Artificial Intelligence Model Discovers Protein Design Principles,Agentic & multi-agent architectures,Relevant,True,72,72
 Sparks: Multi-Agent Artificial Intelligence Model Discovers Protein Design Principles,Hypothesis & idea generation,Relevant,True,29,29
 The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,Agentic & multi-agent architectures,Relevant,True,72,72
-The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,Evaluation & benchmarking,Relevant,True,106,95
-The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,Knowledge infrastructure & retrieval,Relevant,True,135,124
-The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,Surveys & roadmaps,Relevant,True,79,68
-The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,Symbolic & formal discovery,Relevant,True,51,47
+The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,Evaluation & benchmarking,Relevant,True,103,93
+The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,Knowledge infrastructure & retrieval,Relevant,True,89,80
+The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,Surveys & roadmaps,Relevant,True,78,67
+The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,Symbolic & formal discovery,Relevant,True,38,36
 The Station: An Open-World Environment for AI-Driven Discovery,Agentic & multi-agent architectures,Relevant,True,72,72
-The Station: An Open-World Environment for AI-Driven Discovery,Evaluation & benchmarking,Relevant,True,106,95
-The Station: An Open-World Environment for AI-Driven Discovery,Tool-mediated experimentation,Relevant,True,86,79
-The Station: An Open-World Environment for AI-Driven Discovery,Knowledge infrastructure & retrieval,Relevant,True,135,124
-The Station: An Open-World Environment for AI-Driven Discovery,Surveys & roadmaps,Relevant,True,79,68
-The Station: An Open-World Environment for AI-Driven Discovery,Symbolic & formal discovery,Relevant,True,51,47
-Toward a Team of AI-made Scientists for Scientific Discovery from Gene Expression Data,Evaluation & benchmarking,Relevant,True,106,95
-Toward a Team of AI-made Scientists for Scientific Discovery from Gene Expression Data,Tool-mediated experimentation,Relevant,True,86,79
-Toward a Team of AI-made Scientists for Scientific Discovery from Gene Expression Data,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Toward Automated Knowledge Discovery in Case-Based Reasoning,Tool-mediated experimentation,Relevant,True,86,79
-Toward Automated Knowledge Discovery in Case-Based Reasoning,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Toward Automated Knowledge Discovery in Case-Based Reasoning,Surveys & roadmaps,Relevant,True,79,68
-Toward Automated Knowledge Discovery in Case-Based Reasoning,Symbolic & formal discovery,Relevant,True,51,47
-"Toward Automated Scientific Discovery in Hydrology: The Opportunities and Dangers of <span style=""font-variant:small-caps;"">AI</span> Augmented Research Frameworks",Tool-mediated experimentation,Relevant,True,86,79
-"Toward Automated Scientific Discovery in Hydrology: The Opportunities and Dangers of <span style=""font-variant:small-caps;"">AI</span> Augmented Research Frameworks",Knowledge infrastructure & retrieval,Relevant,True,135,124
-"Toward Automated Scientific Discovery in Hydrology: The Opportunities and Dangers of <span style=""font-variant:small-caps;"">AI</span> Augmented Research Frameworks",Symbolic & formal discovery,Relevant,True,51,47
+The Station: An Open-World Environment for AI-Driven Discovery,Evaluation & benchmarking,Relevant,True,103,93
+The Station: An Open-World Environment for AI-Driven Discovery,Tool-mediated experimentation,Relevant,True,67,63
+The Station: An Open-World Environment for AI-Driven Discovery,Knowledge infrastructure & retrieval,Relevant,True,89,80
+The Station: An Open-World Environment for AI-Driven Discovery,Surveys & roadmaps,Relevant,True,78,67
+The Station: An Open-World Environment for AI-Driven Discovery,Symbolic & formal discovery,Relevant,True,38,36
+Toward a Team of AI-made Scientists for Scientific Discovery from Gene Expression Data,Evaluation & benchmarking,Relevant,True,103,93
+Toward a Team of AI-made Scientists for Scientific Discovery from Gene Expression Data,Tool-mediated experimentation,Relevant,True,67,63
+Toward Automated Knowledge Discovery in Case-Based Reasoning,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Toward Automated Knowledge Discovery in Case-Based Reasoning,Surveys & roadmaps,Relevant,True,78,67
+Toward Automated Knowledge Discovery in Case-Based Reasoning,Symbolic & formal discovery,Relevant,True,38,36
+"Toward Automated Scientific Discovery in Hydrology: The Opportunities and Dangers of <span style=""font-variant:small-caps;"">AI</span> Augmented Research Frameworks",Tool-mediated experimentation,Relevant,True,67,63
+"Toward Automated Scientific Discovery in Hydrology: The Opportunities and Dangers of <span style=""font-variant:small-caps;"">AI</span> Augmented Research Frameworks",Knowledge infrastructure & retrieval,Relevant,True,89,80
 Toward autonomous discovery: agentic AI and the future of ophthalmic research,Agentic & multi-agent architectures,Relevant,True,72,72
-Toward autonomous discovery: agentic AI and the future of ophthalmic research,Evaluation & benchmarking,Relevant,True,106,95
-Toward autonomous discovery: agentic AI and the future of ophthalmic research,Tool-mediated experimentation,Relevant,True,86,79
-Toward autonomous discovery: agentic AI and the future of ophthalmic research,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Toward autonomous discovery: agentic AI and the future of ophthalmic research,Surveys & roadmaps,Relevant,True,79,68
+Toward autonomous discovery: agentic AI and the future of ophthalmic research,Evaluation & benchmarking,Relevant,True,103,93
+Toward autonomous discovery: agentic AI and the future of ophthalmic research,Surveys & roadmaps,Relevant,True,78,67
 Toward autonomous discovery: agentic AI and the future of ophthalmic research,Hypothesis & idea generation,Relevant,True,29,29
 TRACE: A Multi-Agent System for Autonomous Physical Reasoning for Seismology,Agentic & multi-agent architectures,Relevant,True,72,72
-TRACE: A Multi-Agent System for Autonomous Physical Reasoning for Seismology,Tool-mediated experimentation,Relevant,True,86,79
-TRACE: A Multi-Agent System for Autonomous Physical Reasoning for Seismology,Knowledge infrastructure & retrieval,Relevant,True,135,124
-TRACE: A Multi-Agent System for Autonomous Physical Reasoning for Seismology,Surveys & roadmaps,Relevant,True,79,68
-TRACE: A Multi-Agent System for Autonomous Physical Reasoning for Seismology,Symbolic & formal discovery,Relevant,True,51,47
-Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts,Tool-mediated experimentation,Relevant,True,86,79
-Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts,Surveys & roadmaps,Relevant,True,79,68
-Empowering Generalist Material Intelligence with Large Language Models,Knowledge infrastructure & retrieval,Relevant,True,135,124
-Empowering Generalist Material Intelligence with Large Language Models,Surveys & roadmaps,Relevant,True,79,68
-"<span style=""font-variant:small-caps;"">arXiv</span> E‐prints and the journal of record: An analysis of roles and relationships",Knowledge infrastructure & retrieval,MO,False,135,124
-A Survey on LLM-as-a-Judge,Evaluation & benchmarking,MO,False,106,95
-A Survey on LLM-as-a-Judge,Tool-mediated experimentation,MO,False,86,79
-A Survey on LLM-as-a-Judge,Knowledge infrastructure & retrieval,MO,False,135,124
-A Survey on LLM-as-a-Judge,Surveys & roadmaps,MO,False,79,68
-A systematic review of privacy-preserving methods deployed with blockchain and federated learning for the telemedicine,Tool-mediated experimentation,MO,False,86,79
-A systematic review of privacy-preserving methods deployed with blockchain and federated learning for the telemedicine,Surveys & roadmaps,MO,False,79,68
-Advancements in Large Language Models Through Statistical Comparison of Phi-4 and Qwen,Evaluation & benchmarking,MO,False,106,95
-Evaluating the Evaluator: Measuring LLMs’ Adherence to Task Evaluation Instructions,Evaluation & benchmarking,MO,False,106,95
-Evaluating the Evaluator: Measuring LLMs’ Adherence to Task Evaluation Instructions,Surveys & roadmaps,MO,False,79,68
-"Google Scholar, Scopus and the Web of Science: a longitudinal and cross-disciplinary comparison",Evaluation & benchmarking,MO,False,106,95
-"Google Scholar, Scopus and the Web of Science: a longitudinal and cross-disciplinary comparison",Knowledge infrastructure & retrieval,MO,False,135,124
-How to conduct a bibliometric content analysis: Guidelines and contributions of content co-occurrence or co-word literature reviews,Evaluation & benchmarking,MO,False,106,95
-How to conduct a bibliometric content analysis: Guidelines and contributions of content co-occurrence or co-word literature reviews,Knowledge infrastructure & retrieval,MO,False,135,124
-How to conduct a bibliometric content analysis: Guidelines and contributions of content co-occurrence or co-word literature reviews,Surveys & roadmaps,MO,False,79,68
-How to conduct a bibliometric content analysis: Guidelines and contributions of content co-occurrence or co-word literature reviews,Symbolic & formal discovery,MO,False,51,47
-Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,Evaluation & benchmarking,MO,False,106,95
-Privacy in smart speakers: A systematic literature review,Knowledge infrastructure & retrieval,MO,False,135,124
-Privacy in smart speakers: A systematic literature review,Surveys & roadmaps,MO,False,79,68
-ReAct: Synergizing Reasoning and Acting in Language Models,Evaluation & benchmarking,MO,False,106,95
-ReAct: Synergizing Reasoning and Acting in Language Models,Tool-mediated experimentation,MO,False,86,79
-ReAct: Synergizing Reasoning and Acting in Language Models,Knowledge infrastructure & retrieval,MO,False,135,124
-ReAct: Synergizing Reasoning and Acting in Language Models,Surveys & roadmaps,MO,False,79,68
-ReAct: Synergizing Reasoning and Acting in Language Models,Symbolic & formal discovery,MO,False,51,47
-Systematic literature reviews in software engineering - A systematic literature review,Evaluation & benchmarking,MO,False,106,95
-Systematic literature reviews in software engineering - A systematic literature review,Knowledge infrastructure & retrieval,MO,False,135,124
-Systematic literature reviews in software engineering - A systematic literature review,Surveys & roadmaps,MO,False,79,68
-The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review,Evaluation & benchmarking,MO,False,106,95
-The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review,Tool-mediated experimentation,MO,False,86,79
-The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review,Knowledge infrastructure & retrieval,MO,False,135,124
-The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review,Surveys & roadmaps,MO,False,79,68
-The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review,Symbolic & formal discovery,MO,False,51,47
-The global landscape of AI ethics guidelines,Tool-mediated experimentation,MO,False,86,79
-The global landscape of AI ethics guidelines,Surveys & roadmaps,MO,False,79,68
-The PRISMA 2020 statement: an updated guideline for reporting systematic reviews,Knowledge infrastructure & retrieval,MO,False,135,124
-The PRISMA 2020 statement: an updated guideline for reporting systematic reviews,Surveys & roadmaps,MO,False,79,68
-Toolformer: Language Models Can Teach Themselves to Use Tools,Evaluation & benchmarking,MO,False,106,95
-Toolformer: Language Models Can Teach Themselves to Use Tools,Tool-mediated experimentation,MO,False,86,79
-Toolformer: Language Models Can Teach Themselves to Use Tools,Knowledge infrastructure & retrieval,MO,False,135,124
-Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review,Evaluation & benchmarking,MO,False,106,95
-Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review,Tool-mediated experimentation,MO,False,86,79
-Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review,Knowledge infrastructure & retrieval,MO,False,135,124
-Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review,Surveys & roadmaps,MO,False,79,68
-Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review,Symbolic & formal discovery,MO,False,51,47
-A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand,Tool-mediated experimentation,MA,True,86,79
-A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand,Knowledge infrastructure & retrieval,MA,True,135,124
-A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand,Surveys & roadmaps,MA,True,79,68
+TRACE: A Multi-Agent System for Autonomous Physical Reasoning for Seismology,Knowledge infrastructure & retrieval,Relevant,True,89,80
+TRACE: A Multi-Agent System for Autonomous Physical Reasoning for Seismology,Surveys & roadmaps,Relevant,True,78,67
+TRACE: A Multi-Agent System for Autonomous Physical Reasoning for Seismology,Symbolic & formal discovery,Relevant,True,38,36
+Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts,Tool-mediated experimentation,Relevant,True,67,63
+Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts,Surveys & roadmaps,Relevant,True,78,67
+Empowering Generalist Material Intelligence with Large Language Models,Knowledge infrastructure & retrieval,Relevant,True,89,80
+Empowering Generalist Material Intelligence with Large Language Models,Surveys & roadmaps,Relevant,True,78,67
+A Survey on LLM-as-a-Judge,Evaluation & benchmarking,MO,False,103,93
+A Survey on LLM-as-a-Judge,Surveys & roadmaps,MO,False,78,67
+A systematic review of privacy-preserving methods deployed with blockchain and federated learning for the telemedicine,Surveys & roadmaps,MO,False,78,67
+Advancements in Large Language Models Through Statistical Comparison of Phi-4 and Qwen,Evaluation & benchmarking,MO,False,103,93
+Evaluating the Evaluator: Measuring LLMs’ Adherence to Task Evaluation Instructions,Evaluation & benchmarking,MO,False,103,93
+Evaluating the Evaluator: Measuring LLMs’ Adherence to Task Evaluation Instructions,Surveys & roadmaps,MO,False,78,67
+"Google Scholar, Scopus and the Web of Science: a longitudinal and cross-disciplinary comparison",Evaluation & benchmarking,MO,False,103,93
+"Google Scholar, Scopus and the Web of Science: a longitudinal and cross-disciplinary comparison",Knowledge infrastructure & retrieval,MO,False,89,80
+How to conduct a bibliometric content analysis: Guidelines and contributions of content co-occurrence or co-word literature reviews,Knowledge infrastructure & retrieval,MO,False,89,80
+How to conduct a bibliometric content analysis: Guidelines and contributions of content co-occurrence or co-word literature reviews,Surveys & roadmaps,MO,False,78,67
+Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,Evaluation & benchmarking,MO,False,103,93
+Privacy in smart speakers: A systematic literature review,Knowledge infrastructure & retrieval,MO,False,89,80
+Privacy in smart speakers: A systematic literature review,Surveys & roadmaps,MO,False,78,67
+ReAct: Synergizing Reasoning and Acting in Language Models,Evaluation & benchmarking,MO,False,103,93
+ReAct: Synergizing Reasoning and Acting in Language Models,Tool-mediated experimentation,MO,False,67,63
+ReAct: Synergizing Reasoning and Acting in Language Models,Knowledge infrastructure & retrieval,MO,False,89,80
+ReAct: Synergizing Reasoning and Acting in Language Models,Surveys & roadmaps,MO,False,78,67
+ReAct: Synergizing Reasoning and Acting in Language Models,Symbolic & formal discovery,MO,False,38,36
+Systematic literature reviews in software engineering - A systematic literature review,Evaluation & benchmarking,MO,False,103,93
+Systematic literature reviews in software engineering - A systematic literature review,Knowledge infrastructure & retrieval,MO,False,89,80
+Systematic literature reviews in software engineering - A systematic literature review,Surveys & roadmaps,MO,False,78,67
+The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review,Evaluation & benchmarking,MO,False,103,93
+The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review,Tool-mediated experimentation,MO,False,67,63
+The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review,Knowledge infrastructure & retrieval,MO,False,89,80
+The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review,Surveys & roadmaps,MO,False,78,67
+The global landscape of AI ethics guidelines,Surveys & roadmaps,MO,False,78,67
+The PRISMA 2020 statement: an updated guideline for reporting systematic reviews,Knowledge infrastructure & retrieval,MO,False,89,80
+The PRISMA 2020 statement: an updated guideline for reporting systematic reviews,Surveys & roadmaps,MO,False,78,67
+Toolformer: Language Models Can Teach Themselves to Use Tools,Evaluation & benchmarking,MO,False,103,93
+Toolformer: Language Models Can Teach Themselves to Use Tools,Tool-mediated experimentation,MO,False,67,63
+Toolformer: Language Models Can Teach Themselves to Use Tools,Knowledge infrastructure & retrieval,MO,False,89,80
+Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review,Evaluation & benchmarking,MO,False,103,93
+Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review,Tool-mediated experimentation,MO,False,67,63
+Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review,Knowledge infrastructure & retrieval,MO,False,89,80
+Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review,Surveys & roadmaps,MO,False,78,67
+Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review,Symbolic & formal discovery,MO,False,38,36
+A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand,Tool-mediated experimentation,MA,True,67,63
+A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand,Knowledge infrastructure & retrieval,MA,True,89,80
+A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand,Surveys & roadmaps,MA,True,78,67
 A review of large language models and autonomous agents in chemistry,Agentic & multi-agent architectures,MA,True,72,72
-A review of large language models and autonomous agents in chemistry,Tool-mediated experimentation,MA,True,86,79
-A review of large language models and autonomous agents in chemistry,Knowledge infrastructure & retrieval,MA,True,135,124
-A review of large language models and autonomous agents in chemistry,Surveys & roadmaps,MA,True,79,68
+A review of large language models and autonomous agents in chemistry,Tool-mediated experimentation,MA,True,67,63
+A review of large language models and autonomous agents in chemistry,Knowledge infrastructure & retrieval,MA,True,89,80
+A review of large language models and autonomous agents in chemistry,Surveys & roadmaps,MA,True,78,67
 A survey on large language model based autonomous agents,Agentic & multi-agent architectures,MA,True,72,72
-A survey on large language model based autonomous agents,Knowledge infrastructure & retrieval,MA,True,135,124
-A survey on large language model based autonomous agents,Surveys & roadmaps,MA,True,79,68
+A survey on large language model based autonomous agents,Surveys & roadmaps,MA,True,78,67
 A Vision for Auto Research with LLM Agents,Agentic & multi-agent architectures,MA,True,72,72
-A Vision for Auto Research with LLM Agents,Knowledge infrastructure & retrieval,MA,True,135,124
-A Vision for Auto Research with LLM Agents,Surveys & roadmaps,MA,True,79,68
-A Vision for Auto Research with LLM Agents,Symbolic & formal discovery,MA,True,51,47
+A Vision for Auto Research with LLM Agents,Knowledge infrastructure & retrieval,MA,True,89,80
+A Vision for Auto Research with LLM Agents,Surveys & roadmaps,MA,True,78,67
 Accelerating earth science discovery via multi-agent LLM systems,Agentic & multi-agent architectures,MA,True,72,72
-Accelerating earth science discovery via multi-agent LLM systems,Evaluation & benchmarking,MA,True,106,95
-Accelerating earth science discovery via multi-agent LLM systems,Tool-mediated experimentation,MA,True,86,79
-Accelerating earth science discovery via multi-agent LLM systems,Knowledge infrastructure & retrieval,MA,True,135,124
-Accelerating earth science discovery via multi-agent LLM systems,Surveys & roadmaps,MA,True,79,68
-Accelerating Scientific Discovery with Autonomous Goal-evolving Agents,Symbolic & formal discovery,MA,True,51,47
+Accelerating earth science discovery via multi-agent LLM systems,Evaluation & benchmarking,MA,True,103,93
+Accelerating earth science discovery via multi-agent LLM systems,Knowledge infrastructure & retrieval,MA,True,89,80
+Accelerating earth science discovery via multi-agent LLM systems,Surveys & roadmaps,MA,True,78,67
+Accelerating Scientific Discovery with Autonomous Goal-evolving Agents,Symbolic & formal discovery,MA,True,38,36
 Agent Laboratory: Using LLM Agents as Research Assistants,Agentic & multi-agent architectures,MA,True,72,72
-Agent Laboratory: Using LLM Agents as Research Assistants,Knowledge infrastructure & retrieval,MA,True,135,124
 "Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",Agentic & multi-agent architectures,MA,True,72,72
-"Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",Evaluation & benchmarking,MA,True,106,95
-"Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",Tool-mediated experimentation,MA,True,86,79
-"Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",Knowledge infrastructure & retrieval,MA,True,135,124
-"Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",Surveys & roadmaps,MA,True,79,68
+"Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",Evaluation & benchmarking,MA,True,103,93
+"Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",Tool-mediated experimentation,MA,True,67,63
+"Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",Knowledge infrastructure & retrieval,MA,True,89,80
+"Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",Surveys & roadmaps,MA,True,78,67
 "Agentic AI: a comprehensive survey of architectures, applications, and future directions",Agentic & multi-agent architectures,MA,True,72,72
-"Agentic AI: a comprehensive survey of architectures, applications, and future directions",Tool-mediated experimentation,MA,True,86,79
-"Agentic AI: a comprehensive survey of architectures, applications, and future directions",Knowledge infrastructure & retrieval,MA,True,135,124
-"Agentic AI: a comprehensive survey of architectures, applications, and future directions",Surveys & roadmaps,MA,True,79,68
-"Agentic AI: a comprehensive survey of architectures, applications, and future directions",Symbolic & formal discovery,MA,True,51,47
+"Agentic AI: a comprehensive survey of architectures, applications, and future directions",Tool-mediated experimentation,MA,True,67,63
+"Agentic AI: a comprehensive survey of architectures, applications, and future directions",Surveys & roadmaps,MA,True,78,67
+"Agentic AI: a comprehensive survey of architectures, applications, and future directions",Symbolic & formal discovery,MA,True,38,36
 AgentRxiv: Towards Collaborative Autonomous Research,Agentic & multi-agent architectures,MA,True,72,72
-AgentRxiv: Towards Collaborative Autonomous Research,Evaluation & benchmarking,MA,True,106,95
-AgentRxiv: Towards Collaborative Autonomous Research,Tool-mediated experimentation,MA,True,86,79
-AgentRxiv: Towards Collaborative Autonomous Research,Knowledge infrastructure & retrieval,MA,True,135,124
+AgentRxiv: Towards Collaborative Autonomous Research,Evaluation & benchmarking,MA,True,103,93
 AI-Researcher: Autonomous Scientific Innovation,Agentic & multi-agent architectures,MA,True,72,72
-AI-Researcher: Autonomous Scientific Innovation,Evaluation & benchmarking,MA,True,106,95
-AI-Researcher: Autonomous Scientific Innovation,Knowledge infrastructure & retrieval,MA,True,135,124
-AI-Researcher: Autonomous Scientific Innovation,Surveys & roadmaps,MA,True,79,68
+AI-Researcher: Autonomous Scientific Innovation,Evaluation & benchmarking,MA,True,103,93
+AI-Researcher: Autonomous Scientific Innovation,Knowledge infrastructure & retrieval,MA,True,89,80
+AI-Researcher: Autonomous Scientific Innovation,Surveys & roadmaps,MA,True,78,67
 AI-Researcher: Autonomous Scientific Innovation,Hypothesis & idea generation,MA,True,29,29
-Applications of natural language processing and large language models in materials discovery,Evaluation & benchmarking,MA,True,106,95
-Applications of natural language processing and large language models in materials discovery,Tool-mediated experimentation,MA,True,86,79
-Applications of natural language processing and large language models in materials discovery,Knowledge infrastructure & retrieval,MA,True,135,124
-Applications of natural language processing and large language models in materials discovery,Surveys & roadmaps,MA,True,79,68
-Augmenting large language models with chemistry tools,Tool-mediated experimentation,MA,True,86,79
+Applications of natural language processing and large language models in materials discovery,Evaluation & benchmarking,MA,True,103,93
+Applications of natural language processing and large language models in materials discovery,Tool-mediated experimentation,MA,True,67,63
+Applications of natural language processing and large language models in materials discovery,Knowledge infrastructure & retrieval,MA,True,89,80
+Applications of natural language processing and large language models in materials discovery,Surveys & roadmaps,MA,True,78,67
+Augmenting large language models with chemistry tools,Tool-mediated experimentation,MA,True,67,63
 "Autonomous Agents for Scientific Discovery: Orchestrating Scientists, Language, Code, and Physics",Agentic & multi-agent architectures,MA,True,72,72
-"Autonomous Agents for Scientific Discovery: Orchestrating Scientists, Language, Code, and Physics",Tool-mediated experimentation,MA,True,86,79
-"Autonomous Agents for Scientific Discovery: Orchestrating Scientists, Language, Code, and Physics",Knowledge infrastructure & retrieval,MA,True,135,124
+"Autonomous Agents for Scientific Discovery: Orchestrating Scientists, Language, Code, and Physics",Tool-mediated experimentation,MA,True,67,63
 "Autonomous Agents for Scientific Discovery: Orchestrating Scientists, Language, Code, and Physics",Hypothesis & idea generation,MA,True,29,29
-Autonomous chemical research with large language models,Tool-mediated experimentation,MA,True,86,79
-Autonomous chemical research with large language models,Knowledge infrastructure & retrieval,MA,True,135,124
+Autonomous chemical research with large language models,Tool-mediated experimentation,MA,True,67,63
+Autonomous chemical research with large language models,Knowledge infrastructure & retrieval,MA,True,89,80
 Beyond Static Responses: Multi-Agent LLM Systems as a New Paradigm for Social Science Research,Agentic & multi-agent architectures,MA,True,72,72
-Beyond Static Responses: Multi-Agent LLM Systems as a New Paradigm for Social Science Research,Evaluation & benchmarking,MA,True,106,95
-Beyond Static Responses: Multi-Agent LLM Systems as a New Paradigm for Social Science Research,Tool-mediated experimentation,MA,True,86,79
-Beyond Static Responses: Multi-Agent LLM Systems as a New Paradigm for Social Science Research,Knowledge infrastructure & retrieval,MA,True,135,124
-Beyond Static Responses: Multi-Agent LLM Systems as a New Paradigm for Social Science Research,Symbolic & formal discovery,MA,True,51,47
+Beyond Static Responses: Multi-Agent LLM Systems as a New Paradigm for Social Science Research,Evaluation & benchmarking,MA,True,103,93
+Beyond Static Responses: Multi-Agent LLM Systems as a New Paradigm for Social Science Research,Tool-mediated experimentation,MA,True,67,63
+Beyond Static Responses: Multi-Agent LLM Systems as a New Paradigm for Social Science Research,Knowledge infrastructure & retrieval,MA,True,89,80
 Build Your Personalized Research Group: A Multiagent Framework for Continual and Interactive Science Automation,Agentic & multi-agent architectures,MA,True,72,72
-Build Your Personalized Research Group: A Multiagent Framework for Continual and Interactive Science Automation,Tool-mediated experimentation,MA,True,86,79
-Build Your Personalized Research Group: A Multiagent Framework for Continual and Interactive Science Automation,Knowledge infrastructure & retrieval,MA,True,135,124
+Build Your Personalized Research Group: A Multiagent Framework for Continual and Interactive Science Automation,Knowledge infrastructure & retrieval,MA,True,89,80
 CASCADE: Cumulative Agentic Skill Creation through Autonomous Development and Evolution,Agentic & multi-agent architectures,MA,True,72,72
-CASCADE: Cumulative Agentic Skill Creation through Autonomous Development and Evolution,Evaluation & benchmarking,MA,True,106,95
-CASCADE: Cumulative Agentic Skill Creation through Autonomous Development and Evolution,Tool-mediated experimentation,MA,True,86,79
-CASCADE: Cumulative Agentic Skill Creation through Autonomous Development and Evolution,Knowledge infrastructure & retrieval,MA,True,135,124
-Chain of Ideas: Revolutionizing Research Via Novel Idea Development with LLM Agents,Knowledge infrastructure & retrieval,MA,True,135,124
+CASCADE: Cumulative Agentic Skill Creation through Autonomous Development and Evolution,Evaluation & benchmarking,MA,True,103,93
+CASCADE: Cumulative Agentic Skill Creation through Autonomous Development and Evolution,Tool-mediated experimentation,MA,True,67,63
+CASCADE: Cumulative Agentic Skill Creation through Autonomous Development and Evolution,Knowledge infrastructure & retrieval,MA,True,89,80
 CRISPR-GPT for agentic automation of gene-editing experiments,Agentic & multi-agent architectures,MA,True,72,72
-CRISPR-GPT for agentic automation of gene-editing experiments,Tool-mediated experimentation,MA,True,86,79
+CRISPR-GPT for agentic automation of gene-editing experiments,Tool-mediated experimentation,MA,True,67,63
 Deep Research: A Survey of Autonomous Research Agents,Agentic & multi-agent architectures,MA,True,72,72
-Deep Research: A Survey of Autonomous Research Agents,Evaluation & benchmarking,MA,True,106,95
-Deep Research: A Survey of Autonomous Research Agents,Tool-mediated experimentation,MA,True,86,79
-Deep Research: A Survey of Autonomous Research Agents,Knowledge infrastructure & retrieval,MA,True,135,124
-Deep Research: A Survey of Autonomous Research Agents,Surveys & roadmaps,MA,True,79,68
-DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents,Evaluation & benchmarking,MA,True,106,95
-DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents,Knowledge infrastructure & retrieval,MA,True,135,124
-Dr.Mi-Bench: A Modular-integrated Benchmark for Scientific Deep Research Agent,Evaluation & benchmarking,MA,True,106,95
-Dr.Mi-Bench: A Modular-integrated Benchmark for Scientific Deep Research Agent,Tool-mediated experimentation,MA,True,86,79
-Dr.Mi-Bench: A Modular-integrated Benchmark for Scientific Deep Research Agent,Knowledge infrastructure & retrieval,MA,True,135,124
-Dr.Mi-Bench: A Modular-integrated Benchmark for Scientific Deep Research Agent,Surveys & roadmaps,MA,True,79,68
-Explore to Evolve: Scaling Evolved Aggregation Logic via Proactive Online Exploration for Deep Research Agents,Evaluation & benchmarking,MA,True,106,95
-Explore to Evolve: Scaling Evolved Aggregation Logic via Proactive Online Exploration for Deep Research Agents,Knowledge infrastructure & retrieval,MA,True,135,124
-Explore to Evolve: Scaling Evolved Aggregation Logic via Proactive Online Exploration for Deep Research Agents,Symbolic & formal discovery,MA,True,51,47
+Deep Research: A Survey of Autonomous Research Agents,Evaluation & benchmarking,MA,True,103,93
+Deep Research: A Survey of Autonomous Research Agents,Knowledge infrastructure & retrieval,MA,True,89,80
+Deep Research: A Survey of Autonomous Research Agents,Surveys & roadmaps,MA,True,78,67
+DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents,Evaluation & benchmarking,MA,True,103,93
+DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents,Knowledge infrastructure & retrieval,MA,True,89,80
+Dr.Mi-Bench: A Modular-integrated Benchmark for Scientific Deep Research Agent,Evaluation & benchmarking,MA,True,103,93
+Dr.Mi-Bench: A Modular-integrated Benchmark for Scientific Deep Research Agent,Tool-mediated experimentation,MA,True,67,63
+Dr.Mi-Bench: A Modular-integrated Benchmark for Scientific Deep Research Agent,Knowledge infrastructure & retrieval,MA,True,89,80
+Dr.Mi-Bench: A Modular-integrated Benchmark for Scientific Deep Research Agent,Surveys & roadmaps,MA,True,78,67
+Explore to Evolve: Scaling Evolved Aggregation Logic via Proactive Online Exploration for Deep Research Agents,Evaluation & benchmarking,MA,True,103,93
+Explore to Evolve: Scaling Evolved Aggregation Logic via Proactive Online Exploration for Deep Research Agents,Symbolic & formal discovery,MA,True,38,36
 From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery,Agentic & multi-agent architectures,MA,True,72,72
-From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery,Tool-mediated experimentation,MA,True,86,79
-From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery,Knowledge infrastructure & retrieval,MA,True,135,124
-From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery,Surveys & roadmaps,MA,True,79,68
+From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery,Tool-mediated experimentation,MA,True,67,63
+From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery,Surveys & roadmaps,MA,True,78,67
 HeDA: An Intelligent Agent System for Heatwave Risk Discovery through Automated Knowledge Graph Construction and Multi-layer Risk Propagation Analysis,Agentic & multi-agent architectures,MA,True,72,72
-HeDA: An Intelligent Agent System for Heatwave Risk Discovery through Automated Knowledge Graph Construction and Multi-layer Risk Propagation Analysis,Tool-mediated experimentation,MA,True,86,79
-HeDA: An Intelligent Agent System for Heatwave Risk Discovery through Automated Knowledge Graph Construction and Multi-layer Risk Propagation Analysis,Knowledge infrastructure & retrieval,MA,True,135,124
-HeDA: An Intelligent Agent System for Heatwave Risk Discovery through Automated Knowledge Graph Construction and Multi-layer Risk Propagation Analysis,Surveys & roadmaps,MA,True,79,68
-How AI agents will change research: a scientist’s guide,Tool-mediated experimentation,MA,True,86,79
-How AI agents will change research: a scientist’s guide,Knowledge infrastructure & retrieval,MA,True,135,124
-How Far Are We from Genuinely Useful Deep Research Agents?,Evaluation & benchmarking,MA,True,106,95
-How Far Are We from Genuinely Useful Deep Research Agents?,Knowledge infrastructure & retrieval,MA,True,135,124
-How Far Are We from Genuinely Useful Deep Research Agents?,Surveys & roadmaps,MA,True,79,68
-How Far Are We from Genuinely Useful Deep Research Agents?,Symbolic & formal discovery,MA,True,51,47
+HeDA: An Intelligent Agent System for Heatwave Risk Discovery through Automated Knowledge Graph Construction and Multi-layer Risk Propagation Analysis,Tool-mediated experimentation,MA,True,67,63
+HeDA: An Intelligent Agent System for Heatwave Risk Discovery through Automated Knowledge Graph Construction and Multi-layer Risk Propagation Analysis,Knowledge infrastructure & retrieval,MA,True,89,80
+HeDA: An Intelligent Agent System for Heatwave Risk Discovery through Automated Knowledge Graph Construction and Multi-layer Risk Propagation Analysis,Surveys & roadmaps,MA,True,78,67
+How AI agents will change research: a scientist’s guide,Tool-mediated experimentation,MA,True,67,63
+How Far Are We from Genuinely Useful Deep Research Agents?,Evaluation & benchmarking,MA,True,103,93
+How Far Are We from Genuinely Useful Deep Research Agents?,Knowledge infrastructure & retrieval,MA,True,89,80
+How Far Are We from Genuinely Useful Deep Research Agents?,Surveys & roadmaps,MA,True,78,67
+How Far Are We from Genuinely Useful Deep Research Agents?,Symbolic & formal discovery,MA,True,38,36
 Integrating LLM in Agent-Based Social Simulation: Opportunities and Challenges,Agentic & multi-agent architectures,MA,True,72,72
-Integrating LLM in Agent-Based Social Simulation: Opportunities and Challenges,Evaluation & benchmarking,MA,True,106,95
-Integrating LLM in Agent-Based Social Simulation: Opportunities and Challenges,Knowledge infrastructure & retrieval,MA,True,135,124
-Integrating LLM in Agent-Based Social Simulation: Opportunities and Challenges,Surveys & roadmaps,MA,True,79,68
-Integrating LLM in Agent-Based Social Simulation: Opportunities and Challenges,Symbolic & formal discovery,MA,True,51,47
+Integrating LLM in Agent-Based Social Simulation: Opportunities and Challenges,Evaluation & benchmarking,MA,True,103,93
+Integrating LLM in Agent-Based Social Simulation: Opportunities and Challenges,Knowledge infrastructure & retrieval,MA,True,89,80
+Integrating LLM in Agent-Based Social Simulation: Opportunities and Challenges,Surveys & roadmaps,MA,True,78,67
 InternAgent: When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification,Agentic & multi-agent architectures,MA,True,72,72
-InternAgent: When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification,Evaluation & benchmarking,MA,True,106,95
-InternAgent: When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification,Tool-mediated experimentation,MA,True,86,79
-InternAgent: When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification,Knowledge infrastructure & retrieval,MA,True,135,124
+InternAgent: When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification,Evaluation & benchmarking,MA,True,103,93
 InternAgent: When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification,Hypothesis & idea generation,MA,True,29,29
-InternAgent: When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification,Symbolic & formal discovery,MA,True,51,47
-Language agents achieve superhuman synthesis of scientific knowledge,Evaluation & benchmarking,MA,True,106,95
-Language agents achieve superhuman synthesis of scientific knowledge,Tool-mediated experimentation,MA,True,86,79
-Language agents achieve superhuman synthesis of scientific knowledge,Knowledge infrastructure & retrieval,MA,True,135,124
+InternAgent: When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification,Symbolic & formal discovery,MA,True,38,36
+Language agents achieve superhuman synthesis of scientific knowledge,Evaluation & benchmarking,MA,True,103,93
+Language agents achieve superhuman synthesis of scientific knowledge,Tool-mediated experimentation,MA,True,67,63
+Language agents achieve superhuman synthesis of scientific knowledge,Knowledge infrastructure & retrieval,MA,True,89,80
 "Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",Agentic & multi-agent architectures,MA,True,72,72
-"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",Evaluation & benchmarking,MA,True,106,95
-"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",Tool-mediated experimentation,MA,True,86,79
-"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",Knowledge infrastructure & retrieval,MA,True,135,124
-"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",Surveys & roadmaps,MA,True,79,68
-"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",Symbolic & formal discovery,MA,True,51,47
-Leveraging LLM-based agents for social science research: insights from citation network simulations,Knowledge infrastructure & retrieval,MA,True,135,124
-Leveraging LLM-based agents for social science research: insights from citation network simulations,Surveys & roadmaps,MA,True,79,68
-Leveraging LLM-based agents for social science research: insights from citation network simulations,Symbolic & formal discovery,MA,True,51,47
-"MiroThinker: Pushing the Performance Boundaries of Open-Source Research Agents via Model, Context, and Interactive Scaling",Evaluation & benchmarking,MA,True,106,95
-"MiroThinker: Pushing the Performance Boundaries of Open-Source Research Agents via Model, Context, and Interactive Scaling",Tool-mediated experimentation,MA,True,86,79
-"MiroThinker: Pushing the Performance Boundaries of Open-Source Research Agents via Model, Context, and Interactive Scaling",Knowledge infrastructure & retrieval,MA,True,135,124
-MLGym: A New Framework and Benchmark for Advancing AI Research Agents,Evaluation & benchmarking,MA,True,106,95
-MLGym: A New Framework and Benchmark for Advancing AI Research Agents,Knowledge infrastructure & retrieval,MA,True,135,124
-MLGym: A New Framework and Benchmark for Advancing AI Research Agents,Surveys & roadmaps,MA,True,79,68
+"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",Evaluation & benchmarking,MA,True,103,93
+"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",Tool-mediated experimentation,MA,True,67,63
+"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",Knowledge infrastructure & retrieval,MA,True,89,80
+"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",Surveys & roadmaps,MA,True,78,67
+"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",Symbolic & formal discovery,MA,True,38,36
+Leveraging LLM-based agents for social science research: insights from citation network simulations,Surveys & roadmaps,MA,True,78,67
+Leveraging LLM-based agents for social science research: insights from citation network simulations,Symbolic & formal discovery,MA,True,38,36
+"MiroThinker: Pushing the Performance Boundaries of Open-Source Research Agents via Model, Context, and Interactive Scaling",Evaluation & benchmarking,MA,True,103,93
+"MiroThinker: Pushing the Performance Boundaries of Open-Source Research Agents via Model, Context, and Interactive Scaling",Tool-mediated experimentation,MA,True,67,63
+"MiroThinker: Pushing the Performance Boundaries of Open-Source Research Agents via Model, Context, and Interactive Scaling",Knowledge infrastructure & retrieval,MA,True,89,80
+MLGym: A New Framework and Benchmark for Advancing AI Research Agents,Evaluation & benchmarking,MA,True,103,93
 MOOSE-Chem: Large Language Models for Rediscovering Unseen Chemistry Scientific Hypotheses,Agentic & multi-agent architectures,MA,True,72,72
-MOOSE-Chem: Large Language Models for Rediscovering Unseen Chemistry Scientific Hypotheses,Evaluation & benchmarking,MA,True,106,95
-MOOSE-Chem: Large Language Models for Rediscovering Unseen Chemistry Scientific Hypotheses,Knowledge infrastructure & retrieval,MA,True,135,124
+MOOSE-Chem: Large Language Models for Rediscovering Unseen Chemistry Scientific Hypotheses,Evaluation & benchmarking,MA,True,103,93
+MOOSE-Chem: Large Language Models for Rediscovering Unseen Chemistry Scientific Hypotheses,Knowledge infrastructure & retrieval,MA,True,89,80
 MOOSE-Chem: Large Language Models for Rediscovering Unseen Chemistry Scientific Hypotheses,Hypothesis & idea generation,MA,True,29,29
-PaperQA: Retrieval-Augmented Generative Agent for Scientific Research,Evaluation & benchmarking,MA,True,106,95
-PaperQA: Retrieval-Augmented Generative Agent for Scientific Research,Knowledge infrastructure & retrieval,MA,True,135,124
-ReportBench: Evaluating Deep Research Agents via Academic Survey Tasks,Evaluation & benchmarking,MA,True,106,95
-ReportBench: Evaluating Deep Research Agents via Academic Survey Tasks,Tool-mediated experimentation,MA,True,86,79
-ReportBench: Evaluating Deep Research Agents via Academic Survey Tasks,Knowledge infrastructure & retrieval,MA,True,135,124
-ReportBench: Evaluating Deep Research Agents via Academic Survey Tasks,Surveys & roadmaps,MA,True,79,68
-ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models,Knowledge infrastructure & retrieval,MA,True,135,124
+PaperQA: Retrieval-Augmented Generative Agent for Scientific Research,Evaluation & benchmarking,MA,True,103,93
+PaperQA: Retrieval-Augmented Generative Agent for Scientific Research,Knowledge infrastructure & retrieval,MA,True,89,80
+ReportBench: Evaluating Deep Research Agents via Academic Survey Tasks,Evaluation & benchmarking,MA,True,103,93
+ReportBench: Evaluating Deep Research Agents via Academic Survey Tasks,Tool-mediated experimentation,MA,True,67,63
+ReportBench: Evaluating Deep Research Agents via Academic Survey Tasks,Knowledge infrastructure & retrieval,MA,True,89,80
+ReportBench: Evaluating Deep Research Agents via Academic Survey Tasks,Surveys & roadmaps,MA,True,78,67
+ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models,Knowledge infrastructure & retrieval,MA,True,89,80
 ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models,Hypothesis & idea generation,MA,True,29,29
-ResearchArena: Benchmarking Large Language Models’ Ability to Collect and Organize Information as Research Agents,Evaluation & benchmarking,MA,True,106,95
-ResearchArena: Benchmarking Large Language Models’ Ability to Collect and Organize Information as Research Agents,Knowledge infrastructure & retrieval,MA,True,135,124
-ResearchArena: Benchmarking Large Language Models’ Ability to Collect and Organize Information as Research Agents,Surveys & roadmaps,MA,True,79,68
-ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents,Evaluation & benchmarking,MA,True,106,95
-ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents,Knowledge infrastructure & retrieval,MA,True,135,124
-ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents,Surveys & roadmaps,MA,True,79,68
-ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents,Symbolic & formal discovery,MA,True,51,47
-Risks of AI scientists: prioritizing safeguarding over autonomy,Evaluation & benchmarking,MA,True,106,95
-Risks of AI scientists: prioritizing safeguarding over autonomy,Surveys & roadmaps,MA,True,79,68
+ResearchArena: Benchmarking Large Language Models’ Ability to Collect and Organize Information as Research Agents,Evaluation & benchmarking,MA,True,103,93
+ResearchArena: Benchmarking Large Language Models’ Ability to Collect and Organize Information as Research Agents,Knowledge infrastructure & retrieval,MA,True,89,80
+ResearchArena: Benchmarking Large Language Models’ Ability to Collect and Organize Information as Research Agents,Surveys & roadmaps,MA,True,78,67
+ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents,Evaluation & benchmarking,MA,True,103,93
+ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents,Knowledge infrastructure & retrieval,MA,True,89,80
+ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents,Surveys & roadmaps,MA,True,78,67
+ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents,Symbolic & formal discovery,MA,True,38,36
+Risks of AI scientists: prioritizing safeguarding over autonomy,Evaluation & benchmarking,MA,True,103,93
+Risks of AI scientists: prioritizing safeguarding over autonomy,Surveys & roadmaps,MA,True,78,67
 SafeScientist: Enhancing AI Scientist Safety for Risk-Aware Scientific Discovery,Agentic & multi-agent architectures,MA,True,72,72
-SafeScientist: Enhancing AI Scientist Safety for Risk-Aware Scientific Discovery,Evaluation & benchmarking,MA,True,106,95
-SafeScientist: Enhancing AI Scientist Safety for Risk-Aware Scientific Discovery,Tool-mediated experimentation,MA,True,86,79
-SafeScientist: Enhancing AI Scientist Safety for Risk-Aware Scientific Discovery,Knowledge infrastructure & retrieval,MA,True,135,124
-SafeScientist: Enhancing AI Scientist Safety for Risk-Aware Scientific Discovery,Surveys & roadmaps,MA,True,79,68
-Scientific discovery in the age of artificial intelligence,Evaluation & benchmarking,MA,True,106,95
-Scientific discovery in the age of artificial intelligence,Tool-mediated experimentation,MA,True,86,79
-Scientific discovery in the age of artificial intelligence,Knowledge infrastructure & retrieval,MA,True,135,124
+SafeScientist: Enhancing AI Scientist Safety for Risk-Aware Scientific Discovery,Evaluation & benchmarking,MA,True,103,93
+SafeScientist: Enhancing AI Scientist Safety for Risk-Aware Scientific Discovery,Tool-mediated experimentation,MA,True,67,63
+SafeScientist: Enhancing AI Scientist Safety for Risk-Aware Scientific Discovery,Knowledge infrastructure & retrieval,MA,True,89,80
+SafeScientist: Enhancing AI Scientist Safety for Risk-Aware Scientific Discovery,Surveys & roadmaps,MA,True,78,67
+Scientific discovery in the age of artificial intelligence,Evaluation & benchmarking,MA,True,103,93
+Scientific discovery in the age of artificial intelligence,Tool-mediated experimentation,MA,True,67,63
 "SciMaster: Towards General-Purpose Scientific AI Agents, Part I. X-Master as Foundation: Can We Lead on Humanity's Last Exam?",Agentic & multi-agent architectures,MA,True,72,72
-"SciMaster: Towards General-Purpose Scientific AI Agents, Part I. X-Master as Foundation: Can We Lead on Humanity's Last Exam?",Evaluation & benchmarking,MA,True,106,95
-"SciMaster: Towards General-Purpose Scientific AI Agents, Part I. X-Master as Foundation: Can We Lead on Humanity's Last Exam?",Tool-mediated experimentation,MA,True,86,79
-"SciMaster: Towards General-Purpose Scientific AI Agents, Part I. X-Master as Foundation: Can We Lead on Humanity's Last Exam?",Knowledge infrastructure & retrieval,MA,True,135,124
-"SciMaster: Towards General-Purpose Scientific AI Agents, Part I. X-Master as Foundation: Can We Lead on Humanity's Last Exam?",Surveys & roadmaps,MA,True,79,68
+"SciMaster: Towards General-Purpose Scientific AI Agents, Part I. X-Master as Foundation: Can We Lead on Humanity's Last Exam?",Evaluation & benchmarking,MA,True,103,93
+"SciMaster: Towards General-Purpose Scientific AI Agents, Part I. X-Master as Foundation: Can We Lead on Humanity's Last Exam?",Tool-mediated experimentation,MA,True,67,63
+"SciMaster: Towards General-Purpose Scientific AI Agents, Part I. X-Master as Foundation: Can We Lead on Humanity's Last Exam?",Surveys & roadmaps,MA,True,78,67
 SelfAI: Building a Self-Training AI System with LLM Agents,Agentic & multi-agent architectures,MA,True,72,72
-SelfAI: Building a Self-Training AI System with LLM Agents,Evaluation & benchmarking,MA,True,106,95
-SelfAI: Building a Self-Training AI System with LLM Agents,Tool-mediated experimentation,MA,True,86,79
-SelfAI: Building a Self-Training AI System with LLM Agents,Knowledge infrastructure & retrieval,MA,True,135,124
+SelfAI: Building a Self-Training AI System with LLM Agents,Evaluation & benchmarking,MA,True,103,93
+SelfAI: Building a Self-Training AI System with LLM Agents,Tool-mediated experimentation,MA,True,67,63
+SelfAI: Building a Self-Training AI System with LLM Agents,Knowledge infrastructure & retrieval,MA,True,89,80
 SR-Scientist: Scientific Equation Discovery With Agentic AI,Agentic & multi-agent architectures,MA,True,72,72
-SR-Scientist: Scientific Equation Discovery With Agentic AI,Evaluation & benchmarking,MA,True,106,95
-SR-Scientist: Scientific Equation Discovery With Agentic AI,Tool-mediated experimentation,MA,True,86,79
-SR-Scientist: Scientific Equation Discovery With Agentic AI,Knowledge infrastructure & retrieval,MA,True,135,124
+SR-Scientist: Scientific Equation Discovery With Agentic AI,Evaluation & benchmarking,MA,True,103,93
+SR-Scientist: Scientific Equation Discovery With Agentic AI,Tool-mediated experimentation,MA,True,67,63
+SR-Scientist: Scientific Equation Discovery With Agentic AI,Knowledge infrastructure & retrieval,MA,True,89,80
 SR-Scientist: Scientific Equation Discovery With Agentic AI,Hypothesis & idea generation,MA,True,29,29
-SR-Scientist: Scientific Equation Discovery With Agentic AI,Symbolic & formal discovery,MA,True,51,47
+SR-Scientist: Scientific Equation Discovery With Agentic AI,Symbolic & formal discovery,MA,True,38,36
 Superintelligent Agents Pose Catastrophic Risks: Can Scientist AI Offer a Safer Path?,Agentic & multi-agent architectures,MA,True,72,72
-Superintelligent Agents Pose Catastrophic Risks: Can Scientist AI Offer a Safer Path?,Tool-mediated experimentation,MA,True,86,79
-Superintelligent Agents Pose Catastrophic Risks: Can Scientist AI Offer a Safer Path?,Knowledge infrastructure & retrieval,MA,True,135,124
-The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,Evaluation & benchmarking,MA,True,106,95
-The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,Knowledge infrastructure & retrieval,MA,True,135,124
-The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,Surveys & roadmaps,MA,True,79,68
+Superintelligent Agents Pose Catastrophic Risks: Can Scientist AI Offer a Safer Path?,Tool-mediated experimentation,MA,True,67,63
+The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,Evaluation & benchmarking,MA,True,103,93
+The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,Surveys & roadmaps,MA,True,78,67
 The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,Hypothesis & idea generation,MA,True,29,29
 The Denario project: Deep knowledge AI agents for scientific discovery,Agentic & multi-agent architectures,MA,True,72,72
-The Denario project: Deep knowledge AI agents for scientific discovery,Evaluation & benchmarking,MA,True,106,95
-The Denario project: Deep knowledge AI agents for scientific discovery,Knowledge infrastructure & retrieval,MA,True,135,124
-The Denario project: Deep knowledge AI agents for scientific discovery,Surveys & roadmaps,MA,True,79,68
-The Denario project: Deep knowledge AI agents for scientific discovery,Symbolic & formal discovery,MA,True,51,47
-The Hitchhiker's Guide to Autonomous Research: A Survey of Scientific Agents,Evaluation & benchmarking,MA,True,106,95
-The Hitchhiker's Guide to Autonomous Research: A Survey of Scientific Agents,Knowledge infrastructure & retrieval,MA,True,135,124
-The Hitchhiker's Guide to Autonomous Research: A Survey of Scientific Agents,Surveys & roadmaps,MA,True,79,68
-The Hitchhiker's Guide to Autonomous Research: A Survey of Scientific Agents,Symbolic & formal discovery,MA,True,51,47
+The Denario project: Deep knowledge AI agents for scientific discovery,Evaluation & benchmarking,MA,True,103,93
+The Denario project: Deep knowledge AI agents for scientific discovery,Knowledge infrastructure & retrieval,MA,True,89,80
+The Denario project: Deep knowledge AI agents for scientific discovery,Surveys & roadmaps,MA,True,78,67
+The Denario project: Deep knowledge AI agents for scientific discovery,Symbolic & formal discovery,MA,True,38,36
+The Hitchhiker's Guide to Autonomous Research: A Survey of Scientific Agents,Evaluation & benchmarking,MA,True,103,93
+The Hitchhiker's Guide to Autonomous Research: A Survey of Scientific Agents,Surveys & roadmaps,MA,True,78,67
 The Rise and Potential of Large Language Model Based Agents: A Survey,Agentic & multi-agent architectures,MA,True,72,72
-The Rise and Potential of Large Language Model Based Agents: A Survey,Evaluation & benchmarking,MA,True,106,95
-The Rise and Potential of Large Language Model Based Agents: A Survey,Tool-mediated experimentation,MA,True,86,79
-The Rise and Potential of Large Language Model Based Agents: A Survey,Knowledge infrastructure & retrieval,MA,True,135,124
-The Rise and Potential of Large Language Model Based Agents: A Survey,Surveys & roadmaps,MA,True,79,68
-The rise and potential opportunities of large language model agents in bioinformatics and biomedicine,Surveys & roadmaps,MA,True,79,68
-Towards autonomous quantum physics research using LLM agents with access to intelligent tools,Evaluation & benchmarking,MA,True,106,95
-Towards autonomous quantum physics research using LLM agents with access to intelligent tools,Tool-mediated experimentation,MA,True,86,79
-Towards autonomous quantum physics research using LLM agents with access to intelligent tools,Knowledge infrastructure & retrieval,MA,True,135,124
+The Rise and Potential of Large Language Model Based Agents: A Survey,Evaluation & benchmarking,MA,True,103,93
+The Rise and Potential of Large Language Model Based Agents: A Survey,Tool-mediated experimentation,MA,True,67,63
+The Rise and Potential of Large Language Model Based Agents: A Survey,Surveys & roadmaps,MA,True,78,67
+The rise and potential opportunities of large language model agents in bioinformatics and biomedicine,Surveys & roadmaps,MA,True,78,67
+Towards autonomous quantum physics research using LLM agents with access to intelligent tools,Tool-mediated experimentation,MA,True,67,63
+Towards autonomous quantum physics research using LLM agents with access to intelligent tools,Knowledge infrastructure & retrieval,MA,True,89,80
 Towards autonomous quantum physics research using LLM agents with access to intelligent tools,Hypothesis & idea generation,MA,True,29,29
-Towards autonomous quantum physics research using LLM agents with access to intelligent tools,Symbolic & formal discovery,MA,True,51,47
-Towards LLM-enabled autonomous combustion research: A literature-aware agent for self-corrective modeling workflows,Evaluation & benchmarking,MA,True,106,95
-Towards LLM-enabled autonomous combustion research: A literature-aware agent for self-corrective modeling workflows,Tool-mediated experimentation,MA,True,86,79
-Towards LLM-enabled autonomous combustion research: A literature-aware agent for self-corrective modeling workflows,Knowledge infrastructure & retrieval,MA,True,135,124
+Towards autonomous quantum physics research using LLM agents with access to intelligent tools,Symbolic & formal discovery,MA,True,38,36
+Towards LLM-enabled autonomous combustion research: A literature-aware agent for self-corrective modeling workflows,Evaluation & benchmarking,MA,True,103,93
+Towards LLM-enabled autonomous combustion research: A literature-aware agent for self-corrective modeling workflows,Tool-mediated experimentation,MA,True,67,63
+Towards LLM-enabled autonomous combustion research: A literature-aware agent for self-corrective modeling workflows,Knowledge infrastructure & retrieval,MA,True,89,80
 Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents,Agentic & multi-agent architectures,MA,True,72,72
-Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents,Evaluation & benchmarking,MA,True,106,95
-Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents,Tool-mediated experimentation,MA,True,86,79
-Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents,Knowledge infrastructure & retrieval,MA,True,135,124
-Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents,Surveys & roadmaps,MA,True,79,68
+Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents,Evaluation & benchmarking,MA,True,103,93
+Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents,Tool-mediated experimentation,MA,True,67,63
+Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents,Surveys & roadmaps,MA,True,78,67
 Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents,Hypothesis & idea generation,MA,True,29,29
-WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent,Evaluation & benchmarking,MA,True,106,95
-WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent,Tool-mediated experimentation,MA,True,86,79
-WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent,Knowledge infrastructure & retrieval,MA,True,135,124
-WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent,Symbolic & formal discovery,MA,True,51,47
-What Does It Take to Be a Good AI Research Agent? Studying the Role of Ideation Diversity,Evaluation & benchmarking,MA,True,106,95
-What Does It Take to Be a Good AI Research Agent? Studying the Role of Ideation Diversity,Knowledge infrastructure & retrieval,MA,True,135,124
+WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent,Evaluation & benchmarking,MA,True,103,93
+WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent,Tool-mediated experimentation,MA,True,67,63
+WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent,Knowledge infrastructure & retrieval,MA,True,89,80
+WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent,Symbolic & formal discovery,MA,True,38,36
+What Does It Take to Be a Good AI Research Agent? Studying the Role of Ideation Diversity,Evaluation & benchmarking,MA,True,103,93
