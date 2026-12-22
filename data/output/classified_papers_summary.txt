@@ -1,0 +1,15 @@
+Theme assignment method: keyword
+                                      All papers  Candidates
+Papers                                       162         143
+Papers with themes                           156         141
+Papers without themes                          6           2
+Theme assignments                            476         440
+Agentic & multi-agent architectures           72          72
+Evaluation & benchmarking                    103          93
+Tool-mediated experimentation                 67          63
+Knowledge infrastructure & retrieval          89          80
+Surveys & roadmaps                            78          67
+Hypothesis & idea generation                  29          29
+Symbolic & formal discovery                   38          36
+Saved: data/output/classified_papers.csv
+Summary: data/output/classified_papers_summary.txt
