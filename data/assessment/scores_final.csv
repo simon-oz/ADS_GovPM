@@ -1,0 +1,17 @@
+system,sample,primary_citation,L1a,L1b,L1c,L2a,L2b,L2c,L3a,L3b,L3c,L4a,L4b,L4c
+Coscientist,Primary,"Boiko et al. (2023), Nature",1,0,0,1,1,0,1,0,0,0,0,0
+ChemCrow,Primary,"Bran et al. (2024), Nature Machine Intelligence",1,0,0,1,1,0,1,0,0.5,0,0,0
+AI Scientist v2,Primary,"Yamada et al. (2025), arXiv",1,0.5,0,1,1,0.5,1,0.5,1,0,0,0
+ResearchAgent,Primary,Baek et al. (2025),1,0,0,1,0.5,0.5,0,0,0.5,0,0,0
+Kosmos,Primary,"Mitchener et al. (2025), arXiv",1,0,0,1,1,0.5,1,0,0,1,0.5,1
+InternAgent,Primary,"InternAgent Team et al. (2025), arXiv",1,0,0,0.5,1,0.5,0.5,0,1,0,1,0
+AgenticSciML,Primary,"Jiang & Karniadakis (2025), arXiv",1,0.5,1,1,1,0.5,1,1,0.5,1,0,0
+AgentRxiv,Primary,"Schmidgall & Moor (2025b), arXiv",1,0,0,1,1,0.5,0,0,1,0,0,0
+HeDA,Primary,"Wang, Y. et al. (2025), arXiv",1,0,0,0.5,0.5,0,0.5,0,0,1,1,0
+ProtAgents,Primary,"Ghafarollahi & Buehler (2024), Digital Discovery",1,0.5,0,1,0.5,0,0.5,0,0,1,0,0
+SR-Scientist,Primary,"Xia et al. (2025), arXiv",1,0,0,1,0.5,0.5,0.5,0,1,1,0,0
+AI Scientist,Sensitivity (lineage),"Lu et al. (2024), arXiv",1,0,0,1,1,1,0.5,0,1,0,0,0
+Agent Laboratory,Sensitivity (lineage),"Schmidgall et al. (2025a), arXiv",1,0,0,0,1,0.5,0.5,0,1,0,0,0
+PaperQA,Sensitivity (autonomy),"Lála et al. (2023), arXiv",1,0,0,1,1,0.5,1,0,1,0,0,0.5
+MiroThinker,Sensitivity (autonomy),MiroMind Team et al. (2025),1,0,0,1,1,0,1,0,0,0,0,0
+Trehan & Chopra,Sensitivity (case study),"Trehan & Chopra (2026), arXiv",1,0.5,0,1,1,0,1,0.5,0,0,0,0

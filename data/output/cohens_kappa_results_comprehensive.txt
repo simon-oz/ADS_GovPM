@@ -1,75 +1,96 @@
-======================================================================
 Cohen's Kappa Analysis Results
-Comprehensive Analysis: Whole Dataset & Post-2023 Dataset
-======================================================================
 
 Columns Analyzed:
-  - Relevance_phi-4-15b
-  - Relevance_qwen2.5-14b-it
-  - Relevance_qwen3-30b-a3b-it
-  - Human_judge
+  - Relevance_phi-4-15b (missing or invalid: 0)
+  - Relevance_qwen2.5-14b-it (missing or invalid: 0)
+  - Relevance_qwen3-30b-a3b-it (missing or invalid: 0)
+  - mj_vote (missing or invalid: 0)
+  - Human_judge (missing or invalid: 0)
 
-Source Definitions:
-  - Arxiv: Source contains 'A' (A, AS, AW, ASW)
-  - Scopus: Source contains 'S' (S, AS, SW, ASW)
-  - WoS: Source contains 'W' (W, AW, SW, ASW)
+mj_vote is a retrospective two-of-three vote requiring all three model labels.
+Each model contributes to the vote. Human_judge is excluded from the vote and unchanged.
+Each comparison uses paired valid decisions. N/A denotes an undefined result.
+TP = true positives, FP = false positives, FN = false negatives, TN = true negatives.
+Sources overlap. A = arXiv, S = Scopus, W = Web of Science.
 
 ======================================================================
 Whole Dataset (n=240)
 ======================================================================
 
-----------------------------------------------------------------------
 Overall Pairwise Cohen's Kappa
 ----------------------------------------------------------------------
+phi-4-15b vs mj_vote: Kappa=0.9448 (Almost Perfect), Agreement=97.92%, n=240
+qwen3-30b-a3b vs mj_vote: Kappa=0.6717 (Substantial), Agreement=89.17%, n=240
+phi-4-15b vs qwen3-30b-a3b: Kappa=0.6051 (Substantial), Agreement=87.08%, n=240
+qwen2.5-14b vs Human: Kappa=0.5613 (Moderate), Agreement=77.92%, n=240
+qwen2.5-14b vs mj_vote: Kappa=0.5107 (Moderate), Agreement=75.83%, n=240
+phi-4-15b vs qwen2.5-14b: Kappa=0.4684 (Moderate), Agreement=73.75%, n=240
+mj_vote vs Human: Kappa=0.3148 (Fair), Agreement=61.25%, n=240
+phi-4-15b vs Human: Kappa=0.2941 (Fair), Agreement=60.00%, n=240
+qwen2.5-14b vs qwen3-30b-a3b: Kappa=0.2877 (Fair), Agreement=65.00%, n=240
+qwen3-30b-a3b vs Human: Kappa=0.1909 (Slight), Agreement=52.08%, n=240
 
-phi-4-15b vs qwen3-30b-a3b: Kappa=0.6051 (Substantial), Agreement=87.08%
-qwen2.5-14b vs Human: Kappa=0.5613 (Moderate), Agreement=77.92%
-phi-4-15b vs qwen2.5-14b: Kappa=0.4684 (Moderate), Agreement=73.75%
-phi-4-15b vs Human: Kappa=0.2941 (Fair), Agreement=60.00%
-qwen2.5-14b vs qwen3-30b-a3b: Kappa=0.2877 (Fair), Agreement=65.00%
-qwen3-30b-a3b vs Human: Kappa=0.1909 (Slight), Agreement=52.08%
+Counts against the final human decision (positive = Relevant)
+Decision              TP    FP    FN    TN     n
+phi-4-15b             86    94     2    58   240
+qwen2.5-14b           79    44     9   108   240
+qwen3-30b-a3b         88   115     0    37   240
+mj_vote               87    92     1    60   240
 
-----------------------------------------------------------------------
-Cohen's Kappa by Source (Human vs Models)
-----------------------------------------------------------------------
-
-Source     phi-4-15b    qwen2.5-14b  qwen3-30b    N     
-----------------------------------------------------
-Arxiv      0.4151       0.6654       0.1904       122   
-Scopus     0.2005       0.4282       0.1411       125   
-WoS        0.2617       0.4094       0.1304       50    
+Cohen's Kappa by Source (valid pairs in parentheses)
+Comparison                                  arXiv         Scopus            WoS
+phi-4-15b vs qwen2.5-14b             0.5419 (122)   0.4063 (125)    0.5514 (50)
+phi-4-15b vs qwen3-30b-a3b           0.4959 (122)   0.6417 (125)    0.6333 (50)
+phi-4-15b vs mj_vote                 0.9752 (122)   0.9232 (125)    1.0000 (50)
+phi-4-15b vs Human                   0.4151 (122)   0.2005 (125)    0.2617 (50)
+qwen2.5-14b vs qwen3-30b-a3b         0.2158 (122)   0.2902 (125)    0.2998 (50)
+qwen2.5-14b vs mj_vote               0.5589 (122)   0.4628 (125)    0.5514 (50)
+qwen2.5-14b vs Human                 0.6654 (122)   0.4282 (125)    0.4094 (50)
+qwen3-30b-a3b vs mj_vote             0.5146 (122)   0.7324 (125)    0.6333 (50)
+qwen3-30b-a3b vs Human               0.1904 (122)   0.1411 (125)    0.1304 (50)
+mj_vote vs Human                     0.4315 (122)   0.2148 (125)    0.2617 (50)
 
 ======================================================================
 Post-2023 Dataset (Year > 2023) (n=161)
 ======================================================================
 
-----------------------------------------------------------------------
 Overall Pairwise Cohen's Kappa
 ----------------------------------------------------------------------
+phi-4-15b vs mj_vote: Kappa=0.9840 (Almost Perfect), Agreement=99.38%, n=161
+qwen2.5-14b vs Human: Kappa=0.7260 (Substantial), Agreement=86.34%, n=161
+qwen2.5-14b vs mj_vote: Kappa=0.5607 (Moderate), Agreement=78.88%, n=161
+qwen3-30b-a3b vs mj_vote: Kappa=0.5498 (Moderate), Agreement=85.71%, n=161
+phi-4-15b vs qwen2.5-14b: Kappa=0.5482 (Moderate), Agreement=78.26%, n=161
+phi-4-15b vs qwen3-30b-a3b: Kappa=0.5371 (Moderate), Agreement=85.09%, n=161
+mj_vote vs Human: Kappa=0.5208 (Moderate), Agreement=76.40%, n=161
+phi-4-15b vs Human: Kappa=0.5084 (Moderate), Agreement=75.78%, n=161
+qwen3-30b-a3b vs Human: Kappa=0.2493 (Fair), Agreement=63.35%, n=161
+qwen2.5-14b vs qwen3-30b-a3b: Kappa=0.2454 (Fair), Agreement=64.60%, n=161
 
-qwen2.5-14b vs Human: Kappa=0.7260 (Substantial), Agreement=86.34%
-phi-4-15b vs qwen2.5-14b: Kappa=0.5482 (Moderate), Agreement=78.26%
-phi-4-15b vs qwen3-30b-a3b: Kappa=0.5371 (Moderate), Agreement=85.09%
-phi-4-15b vs Human: Kappa=0.5084 (Moderate), Agreement=75.78%
-qwen3-30b-a3b vs Human: Kappa=0.2493 (Fair), Agreement=63.35%
-qwen2.5-14b vs qwen3-30b-a3b: Kappa=0.2454 (Fair), Agreement=64.60%
+Counts against the final human decision (positive = Relevant)
+Decision              TP    FP    FN    TN     n
+phi-4-15b             81    37     2    41   161
+qwen2.5-14b           74    13     9    65   161
+qwen3-30b-a3b         83    59     0    19   161
+mj_vote               82    37     1    41   161
 
-----------------------------------------------------------------------
-Cohen's Kappa by Source (Human vs Models)
-----------------------------------------------------------------------
+Cohen's Kappa by Source (valid pairs in parentheses)
+Comparison                                  arXiv         Scopus            WoS
+phi-4-15b vs qwen2.5-14b             0.5168 (111)    0.5664 (57)    0.5818 (23)
+phi-4-15b vs qwen3-30b-a3b           0.4096 (111)    0.5957 (57)    0.4390 (23)
+phi-4-15b vs mj_vote                 0.9721 (111)    1.0000 (57)    1.0000 (23)
+phi-4-15b vs Human                   0.4326 (111)    0.6275 (57)    0.7356 (23)
+qwen2.5-14b vs qwen3-30b-a3b         0.1534 (111)    0.2871 (57)    0.2069 (23)
+qwen2.5-14b vs mj_vote               0.5354 (111)    0.5664 (57)    0.5818 (23)
+qwen2.5-14b vs Human                 0.7019 (111)    0.7816 (57)    0.8271 (23)
+qwen3-30b-a3b vs mj_vote             0.4280 (111)    0.5957 (57)    0.4390 (23)
+qwen3-30b-a3b vs Human               0.1623 (111)    0.3249 (57)    0.2812 (23)
+mj_vote vs Human                     0.4507 (111)    0.6275 (57)    0.7356 (23)
 
-Source     phi-4-15b    qwen2.5-14b  qwen3-30b    N     
-----------------------------------------------------
-Arxiv      0.4326       0.7019       0.1623       111   
-Scopus     0.6275       0.7816       0.3249       57    
-WoS        0.7356       0.8271       0.2812       23    
-
-======================================================================
 Interpretation Guide
-======================================================================
-  < 0.00: Poor
-  0.00 - 0.20: Slight
-  0.21 - 0.40: Fair
-  0.41 - 0.60: Moderate
-  0.61 - 0.80: Substantial
-  0.81 - 1.00: Almost Perfect
+  k < 0: Poor
+  0.00 <= k < 0.20: Slight
+  0.20 <= k < 0.40: Fair
+  0.40 <= k < 0.60: Moderate
+  0.60 <= k < 0.80: Substantial
+  0.80 <= k <= 1.00: Almost Perfect

@@ -1,3 +1,4 @@
+# relevant_judge_llms_clean.py
 """Screen the Step 2 merge with three models and prepare a CSV for author lookup."""
 
 import ctypes
@@ -29,7 +30,7 @@ TOPIC = '"agentic autonomous discovery" OR "Automated knowledge discovery with a
 MODELS = (
     ("Qwen/Qwen3-30B-A3B", "Relevance_qwen3-30b-a3b-it", 128),
     ("Qwen/Qwen2.5-14B-Instruct", "Relevance_qwen2.5-14b-it", 128),
-    ("microsoft/Phi-4-reasoning", "Relevance_phi-4-15b", 4096),
+    ("microsoft/Phi-4", "Relevance_phi-4-15b", 4096),
 )
 
 

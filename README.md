@@ -13,9 +13,13 @@ ADS_GovPM/
 │   ├── merge_files.py                        # Merges arXiv, Scopus, and Web of Science exports, deduplicating by normalized title
 │   ├── relevant_judge_llms_clean.py          # Runs local LLMs (Qwen3, Qwen2.5, Phi-4) to generate relevance judgments for merged papers
 │   ├── fill_empty_author_names.py            # Populates missing author names in the relevance judgment CSV using the merged dataset
-│   ├── calculate_cohens_kappa_by_source_year.py # Calculates Cohen’s κ agreement between model judgments and human decisions
-│   └── paper_theme_assign.py                 # Assigns thematic keywords to papers and generates classification statistics
+│   ├── calculate_cohens_kappa_by_source_year.py # Compares the models, their majority vote and the final human decisions
+│   ├── paper_theme_assign.py                 # Assigns thematic keywords to papers and generates classification statistics
+│   └── analyse_adgp_scores.py                # Calculates system and layer scores
 ├── data/                                     # Data directory for inputs and outputs
+│   ├── assessment/                           # System assessment, separate from the literature search
+│   │   ├── adgp_codebook.pdf                # Decision rules for the 12 indicators
+│   │   └── scores_final.csv                 # Final indicator scores for 16 systems
 │   ├── input/                                # Raw input datasets and curated paper lists
 │   │   ├── arxiv-2026-03-28.csv              # Raw arXiv search export (123 records)
 │   │   ├── scopus-2026-03-28.csv             # Raw Scopus search export (128 records)
@@ -26,9 +30,12 @@ ADS_GovPM/
 │       ├── merged-2026-03-28.csv             # Deduplicated and merged dataset (242 records)
 │       ├── merged-2026-03-28_RJ.csv          # Merged dataset with LLM relevance judgment columns
 │       ├── merged-2026-03-28_processed_filled_RJ.csv # Reviewed records for agreement analysis (88 relevant, 152 non-relevant)
-│       ├── cohens_kappa_results_comprehensive.txt # Text file containing Cohen’s κ agreement results
+│       ├── relevance_decisions_with_mj_vote.csv # Titles, three model labels, majority vote and final human decision
+│       ├── cohens_kappa_results_comprehensive.txt # Pairwise agreement and counts against human decisions
 │       ├── classified_papers.csv             # Theme assignments and candidate flags
-│       └── classified_papers_summary.txt     # Paper totals and counts for each theme
+│       ├── classified_papers_summary.txt     # Paper totals and counts for each theme
+│       ├── classified_papers_relevant.csv    # Assignments for database-derived candidates
+│       └── classified_papers_relevant_summary.txt # Counts for the 84 database-derived candidates
 ```
 
 ## 1. Collect the three bibliographic datasets
@@ -101,14 +108,21 @@ Read the model responses, title and abstract, consulting the full paper where ne
 
 Save this completed copy as `data/output/merged-2026-03-28_processed_filled_RJ.csv` in UTF-8 CSV format. Steps 6 and 7 read this file. The March review comprised **240 records** (88 relevant and 152 non-relevant). Fresh predictions and human judgements can differ.
 
-## 6. Manually curate the paper list
+## 6. Manually monitored dataset and curate the paper list
 
+### 6.1 Manual paper monitoring
+
+Manual paper collecting started from  2023-12-22 through Huggingface Daily Papers, Nature Briefings, and Google Scholar Alert with terms (natural language processing/understanding, large language models). The database screening was completed on 28 March 2026, same day as that of WOS, Scopus and arXiv search. Total manual monitored paper is 315 as on 28 March 2025. The literature collection has continued since then, and all are listed in https://github.com/simon-oz/ADS_GovPM/blob/main/Literature.md up to today. The 60 manually included studies are marked as MA label in paper_list-2026-03-28_labelled.csv, which is already included in the Zenodo deposit. A later review further removed one pre-printed duplicated paper, results in 59 in total.
+
+### 6.2 Paper list curate
 Work from the 88 records marked `Relevant` in Step 5. Keep the full reviewed CSV unchanged for Step 7.
 
 1. Exclude the three relevant papers published before 2022. These are the knowledge acquisition review by Leu and Abbass (2016), KDMAS by Kadar and Tulbure (2017) and the Behavior Babbling paper by Gizzi et al. (2021). This leaves 85 records.
 2. For the two titles beginning with `Probabilistic phase labeling and lattice refinement` (Chang et al.), keep the 2025 journal article and omit the 2023 preprint from the paper list. Both versions remain in the agreement analysis.
 
 Carry the **84 screened candidates** forward to Step 8.
+
+Combining the 84 screened candidates with the 59 monitored paper is the 143 final paper list. 
 
 ## 7. Calculate Cohen’s κ
 
@@ -118,7 +132,12 @@ python src/calculate_cohens_kappa_by_source_year.py
 
 The script reads all 240 records in `data/output/merged-2026-03-28_processed_filled_RJ.csv` from Step 5. Before running it on new predictions, verify that each response contains one explicit decision, either `Relevance: Relevant` or `Relevance: Not Relevant`.
 
-The script writes `data/output/cohens_kappa_results_comprehensive.txt` with overall and source-specific agreement for the full review and the subset of 161 records published from 2024 onwards. Source groups overlap when a paper appears in multiple databases.
+The script calculates `mj_vote` for comparison after human review. Each model has one vote. With three valid labels, the label chosen by at least two models wins. If a model decision is missing or ambiguous, the vote stays blank. The script leaves the reviewed CSV unchanged. Step 6 uses only records marked `Relevant` in `Human_judge`.
+
+- [relevance_decisions_with_mj_vote.csv](data/output/relevance_decisions_with_mj_vote.csv) lists each title, the three model labels, `mj_vote` and `Human_judge` in the original row order.
+- [cohens_kappa_results_comprehensive.txt](data/output/cohens_kappa_results_comprehensive.txt) reports all ten pairwise κ values overall and by source, plus overall percentage agreement and counts of true and false positives and negatives against the human decisions. It covers the full review and the 161 records published from 2024 onwards. Each comparison uses only paired valid labels. Source groups overlap when a paper appears in multiple databases.
+
+Use agreement with `Human_judge` to compare the screening decisions. Agreement between the vote and its three contributing models is descriptive because each model helps determine the vote.
 
 ## 8. Prepare the labelled paper list
 
@@ -170,3 +189,23 @@ To reproduce **Table 1**, use the `Candidates` column in the summary or filter t
 | Hypothesis & idea generation | 29 | 29 | 20 |
 | Surveys & roadmaps | 78 | 67 | 38 |
 | Symbolic & formal discovery | 38 | 36 | 24 |
+
+To generate separate [assignments](data/output/classified_papers_relevant.csv) and a [summary](data/output/classified_papers_relevant_summary.txt) for the 84 database-derived studies, run the optional command below.
+
+```bash
+python src/paper_theme_assign.py --labels Relevant
+```
+
+## Reproduce the ADGP system assessment
+
+This analysis uses the [scoring codebook](data/assessment/adgp_codebook.pdf) and the [final indicator scores](data/assessment/scores_final.csv). It runs independently of the literature search.
+
+```bash
+python src/analyse_adgp_scores.py
+```
+
+The CSV transcribes the 12 indicator scores in Table C1 for each of 16 systems. The `sample` column identifies the 11 primary systems and the reason each of the other five enters the sensitivity analysis. The script prints the four layer subtotals and total for each system in Table 4. It counts only scores of 1 in the main analysis and retains 0.5 in the partial-credit analysis.
+
+The primary mean is 4.18 out of 12 (95% t interval 3.24 to 5.12). With partial credit it is 5.32 (4.32 to 6.32). The script also reports L1 with and without L1a, which all 11 systems meet. It uses 5,000 bootstrap samples of complete systems with a fixed seed of 20260328 for this replication. The KR-20 calculation uses the same variance denominator for each item and the total.
+
+The final matrix supports analysis of the agreed scores. Recalculating inter-rater agreement requires both sets of original ratings. Recalculating theme validation requires the reviewed codes for the original 30-study sample.
